@@ -44,17 +44,13 @@
     "title": "Wholesale Frozen Poultry Supply in Uzbekistan",
     "subtitle": "Reliable wholesale supply of frozen chicken breast fillet and chicken skin for food manufacturers, distributors, and HoReCa businesses."
   },
-  "stock": {
-    "caption": "In stock in Tashkent",
+  "quick": {
+    "title": "Quick price request",
     "product": "Product",
-    "origin": "Origin",
-    "packaging": "Packaging",
-    "available": "Available",
-    "separateBatches": "separate batches",
-    "cartons": "Carton boxes, {min}–{max} kg",
-    "footnote": "Delivery within Tashkent. Wholesale price on request.",
-    "updated": "Stock as of {date}",
-    "requestPrice": "Request price"
+    "quantity": "Quantity, kg",
+    "phone": "Phone",
+    "submit": "Request price",
+    "facts": "{origins} · {min}–{max} kg cartons · delivery within Tashkent"
   },
   "products": {
     "title": "Products",

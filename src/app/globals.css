@@ -182,8 +182,8 @@
 }
 
 /*
- * Hero entrance: the copy rises once, then the stock sheet is uncovered row by
- * row. Everything is visible without animation support or with reduced motion.
+ * Hero entrance: the copy rises once, then the quick price request is
+ * uncovered. Everything is visible without animation support or with reduced motion.
  */
 @keyframes rise {
   from {

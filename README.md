@@ -38,7 +38,6 @@ Nothing below is invented on the site. Each item is hidden or shown as a placeho
 | Production domain, for canonical URLs, sitemap and Open Graph | `NEXT_PUBLIC_SITE_URL` |
 | Street address | `src/config/site.ts` → `location.streetAddress` |
 | Social links | `src/config/site.ts` → `social` |
-| Date the stock figures were last checked | `src/config/site.ts` → `stockUpdatedAt` |
 | Final business name | `src/config/site.ts` → `name` |
 | Quantity per origin batch (Turkey, Belarus) | `src/config/products.ts` → `batches[].stockKg` |
 | Technical specifications: manufacturer, production date, shelf life, storage temperature, glazing, fat content, grade | `src/config/products.ts` → `specs` |
@@ -88,7 +87,7 @@ src/
   components/
     layout/          header, footer, language switcher, mobile menu
     sections/        hero, products, about, industries, documents, delivery, contact
-    products/        stock sheet, product card
+    products/        product card
     forms/           inquiry form
     ui/              shadcn/ui primitives
   config/            site, products, documents

@@ -44,17 +44,13 @@
     "title": "Muzlatilgan tovuq mahsulotlarini ulgurji yetkazib berish",
     "subtitle": "Oziq-ovqat ishlab chiqaruvchilar, distribyutorlar va HoReCa korxonalari uchun muzlatilgan tovuq koʻkrak filesi va tovuq terisini ishonchli ulgurji yetkazib berish."
   },
-  "stock": {
-    "caption": "Toshkentda mavjud",
+  "quick": {
+    "title": "Narxni tez soʻrash",
     "product": "Mahsulot",
-    "origin": "Kelib chiqishi",
-    "packaging": "Qadoq",
-    "available": "Mavjud",
-    "separateBatches": "alohida partiyalar",
-    "cartons": "Karton qutilar, {min}–{max} kg",
-    "footnote": "Toshkent boʻylab yetkazib berish. Ulgurji narx — soʻrov boʻyicha.",
-    "updated": "Qoldiq {date} holatiga",
-    "requestPrice": "Narxni soʻrash"
+    "quantity": "Hajm, kg",
+    "phone": "Telefon",
+    "submit": "Narxni soʻrash",
+    "facts": "{origins} · {min}–{max} kg qutilar · Toshkent boʻylab yetkazib berish"
   },
   "products": {
     "title": "Mahsulotlar",

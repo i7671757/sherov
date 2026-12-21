@@ -56,6 +56,16 @@ export const inquirySchema = z.object({
 
 export type InquiryValues = z.infer<typeof inquirySchema>;
 
+/** The quick form under the hero: product, quantity and a phone to call back. */
+export const quickInquirySchema = inquirySchema.pick({
+  product: true,
+  quantityKg: true,
+  phone: true,
+  website: true,
+});
+
+export type QuickInquiryValues = z.infer<typeof quickInquirySchema>;
+
 export type InquiryErrorKey =
   | "nameRequired"
   | "companyRequired"

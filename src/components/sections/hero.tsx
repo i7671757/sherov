@@ -1,12 +1,29 @@
 import Image from "next/image";
 import { cn } from "cn";
 
-import { StockSheet } from "@/components/products/stock-sheet";
+import { QuickInquiry } from "@/components/forms/quick-inquiry";
 import { buttonVariants } from "@/components/ui/button";
+import { products } from "@/config/products";
 import type { Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/get-messages";
+import { fmt } from "@/lib/format";
+import type { ProductId } from "@/types";
 
 export function Hero({ locale, t }: { locale: Locale; t: Messages }) {
+  const productNames = Object.fromEntries(
+    products.map((product) => [product.id, t.products.items[product.id].short]),
+  ) as Record<ProductId, string>;
+
+  // Confirmed terms across all products, read from the product config.
+  const origins = [
+    ...new Set(products.flatMap((product) => product.batches.map((batch) => batch.origin))),
+  ];
+  const facts = fmt(t.quick.facts, {
+    origins: origins.map((origin) => t.countries[origin]).join(" / "),
+    min: Math.min(...products.map((product) => product.packagingKg.min)),
+    max: Math.max(...products.map((product) => product.packagingKg.max)),
+  });
+
   return (
     <div id="top" tabIndex={-1} className="outline-none">
       <section
@@ -63,9 +80,17 @@ export function Hero({ locale, t }: { locale: Locale; t: Messages }) {
         </div>
       </section>
 
-      {/* The sheet straddles the hero's lower edge. */}
+      {/* The quick price request straddles the hero's lower edge. */}
       <div className="container-page relative z-10 -mt-32 lg:-mt-34">
-        <StockSheet locale={locale} t={t} />
+        <QuickInquiry
+          locale={locale}
+          labels={t.quick}
+          formLabels={t.contact.form}
+          messageLabels={t.inquiryMessage}
+          productNames={productNames}
+          facts={facts}
+          unit={t.units.kg}
+        />
       </div>
     </div>
   );

@@ -55,9 +55,6 @@ export const siteConfig = {
     /** Set to true only if delivery outside Tashkent is really offered. */
     nationwide: false,
   },
-
-  /** Date the stock figures were last checked, "YYYY-MM-DD". Shown under the stock table when set. */
-  stockUpdatedAt: null as string | null,
 } as const;
 
 export type SiteConfig = typeof siteConfig;

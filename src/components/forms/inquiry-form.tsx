@@ -17,9 +17,10 @@ import { fmt, formatNumber } from "@/lib/format";
 import {
   buildInquiryText,
   getInquiryChannel,
+  inquiryPrefillEvent,
   inquiryProductEvent,
-  telegramUrl,
-  whatsappUrl,
+  sendInquiry,
+  type InquiryPrefill,
 } from "@/lib/inquiry";
 import {
   inquiryProducts,
@@ -100,11 +101,20 @@ export function InquiryForm({
     function onEvent(event: Event) {
       selectProduct((event as CustomEvent<string>).detail);
     }
+    // The quick form under the hero hands over what was already typed there.
+    function onPrefill(event: Event) {
+      const { product, quantityKg, phone } = (event as CustomEvent<InquiryPrefill>).detail;
+      selectProduct(product);
+      setValue("quantityKg", quantityKg);
+      setValue("phone", phone);
+    }
     document.addEventListener("click", onClick);
     window.addEventListener(inquiryProductEvent, onEvent);
+    window.addEventListener(inquiryPrefillEvent, onPrefill);
     return () => {
       document.removeEventListener("click", onClick);
       window.removeEventListener(inquiryProductEvent, onEvent);
+      window.removeEventListener(inquiryPrefillEvent, onPrefill);
     };
   }, [setValue]);
 
@@ -135,44 +145,16 @@ export function InquiryForm({
       },
     );
 
-    // SPAM PROTECTION PLACEHOLDER: the hidden "website" field below is a
-    // honeypot. When a backend endpoint is connected, verify a captcha token
-    // (e.g. Cloudflare Turnstile) here and on the server before accepting.
-
-    if (channel === "endpoint") {
-      try {
-        const response = await fetch(siteConfig.inquiry.endpoint!, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            ...values,
-            quantityKg: parseQuantity(values.quantityKg),
-            locale,
-            text,
-          }),
-        });
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        setStatus({ kind: "success", channel: "endpoint" });
-      } catch {
-        setStatus({ kind: "error", reason: "network" });
-      }
-      return;
-    }
-
-    const url =
-      channel === "whatsapp"
-        ? whatsappUrl(text)
-        : channel === "telegram"
-          ? telegramUrl(text)
-          : null;
-
-    if (!url || channel === "none") {
-      setStatus({ kind: "error", reason: "notConfigured" });
-      return;
-    }
-
-    window.open(url, "_blank", "noopener,noreferrer");
-    setStatus({ kind: "success", channel, url });
+    const result = await sendInquiry(text, {
+      ...values,
+      quantityKg: parseQuantity(values.quantityKg),
+      locale,
+    });
+    setStatus(
+      result.ok
+        ? { kind: "success", channel: result.channel, url: result.url }
+        : { kind: "error", reason: result.reason },
+    );
   }
 
   function errorText(key: string | undefined): string | undefined {
@@ -394,7 +376,7 @@ type FieldControlProps = {
   "aria-required": boolean;
 };
 
-function Field({
+export function Field({
   id,
   label,
   optional,

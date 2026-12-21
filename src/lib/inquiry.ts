@@ -60,10 +60,11 @@ export function buildInquiryText(
     "",
     `${labels.product}: ${input.productName}`,
     `${labels.quantity}: ${input.quantity}`,
-    `${labels.company}: ${input.company}`,
-    `${labels.name}: ${input.name}`,
-    `${labels.phone}: ${input.phone}`,
   ];
+  // The quick form asks for neither, so these lines appear only when filled in.
+  if (input.company) lines.push(`${labels.company}: ${input.company}`);
+  if (input.name) lines.push(`${labels.name}: ${input.name}`);
+  lines.push(`${labels.phone}: ${input.phone}`);
   if (input.telegram) lines.push(`${labels.telegram}: ${input.telegram}`);
   if (input.message) lines.push("", `${labels.message}: ${input.message}`);
   return lines.join("\n");
@@ -71,3 +72,53 @@ export function buildInquiryText(
 
 /** Browser event that lets any "request price" link preselect a product in the form. */
 export const inquiryProductEvent = "inquiry:product";
+
+/** Detail of the event the quick form uses to hand its values to the full form. */
+export type InquiryPrefill = { product: string; quantityKg: string; phone: string };
+
+/** Browser event that fills the full form with what was typed into the quick one. */
+export const inquiryPrefillEvent = "inquiry:prefill";
+
+export type InquiryResult =
+  | { ok: true; channel: Exclude<InquiryChannel, "none">; url?: string }
+  | { ok: false; reason: "notConfigured" | "network" };
+
+/**
+ * Delivers an inquiry: POSTs `payload` to the endpoint when one is configured,
+ * otherwise opens WhatsApp (or Telegram) with `text` prefilled.
+ */
+export async function sendInquiry(
+  text: string,
+  payload: Record<string, unknown>,
+): Promise<InquiryResult> {
+  const channel = getInquiryChannel();
+
+  // SPAM PROTECTION PLACEHOLDER: both forms carry a hidden "website" honeypot
+  // field. When a backend endpoint is connected, verify a captcha token
+  // (e.g. Cloudflare Turnstile) here and on the server before accepting.
+
+  if (channel === "endpoint") {
+    try {
+      const response = await fetch(siteConfig.inquiry.endpoint!, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...payload, text }),
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return { ok: true, channel };
+    } catch {
+      return { ok: false, reason: "network" };
+    }
+  }
+
+  const url =
+    channel === "whatsapp"
+      ? whatsappUrl(text)
+      : channel === "telegram"
+        ? telegramUrl(text)
+        : null;
+  if (!url || channel === "none") return { ok: false, reason: "notConfigured" };
+
+  window.open(url, "_blank", "noopener,noreferrer");
+  return { ok: true, channel, url };
+}
