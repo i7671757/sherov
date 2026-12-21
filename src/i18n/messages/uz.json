@@ -1,0 +1,296 @@
+{
+  "meta": {
+    "title": "{brand} — Toshkentda muzlatilgan tovuq mahsulotlarini ulgurji yetkazib berish",
+    "description": "Toshkentda ulgurji savdo: muzlatilgan tovuq koʻkrak filesi va tovuq terisi. Turkiya va Belarusdan partiyalar, 10–20 kg karton qutilar, Toshkent boʻylab yetkazib berish. Narx soʻrov boʻyicha.",
+    "ogAlt": "Paletlardagi karton qutilar joylashgan ombor"
+  },
+  "a11y": {
+    "skipToContent": "Asosiy mazmunga oʻtish",
+    "mainNav": "Asosiy navigatsiya",
+    "footerNav": "Sayt quyi qismidagi navigatsiya",
+    "openMenu": "Menyuni ochish",
+    "closeMenu": "Menyuni yopish",
+    "menuTitle": "Menyu",
+    "language": "Sayt tili",
+    "homeLink": "{brand} — bosh sahifa",
+    "applies": "mos keladi"
+  },
+  "languages": {
+    "ru": "Русский",
+    "uz": "Oʻzbekcha",
+    "en": "English"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "products": "Mahsulotlar",
+    "about": "Biz haqimizda",
+    "documents": "Hujjatlar",
+    "contact": "Aloqa"
+  },
+  "cta": {
+    "requestPrice": "Ulgurji narxni soʻrash",
+    "viewProducts": "Mahsulotlarni koʻrish",
+    "requestDetails": "Mahsulot haqida maʼlumot soʻrash",
+    "requestDocuments": "Hujjatlarni soʻrash"
+  },
+  "countries": {
+    "TR": "Turkiya",
+    "BY": "Belarus"
+  },
+  "units": {
+    "kg": "kg"
+  },
+  "hero": {
+    "title": "Muzlatilgan tovuq mahsulotlarini ulgurji yetkazib berish",
+    "subtitle": "Oziq-ovqat ishlab chiqaruvchilar, distribyutorlar va HoReCa korxonalari uchun muzlatilgan tovuq koʻkrak filesi va tovuq terisini ishonchli ulgurji yetkazib berish."
+  },
+  "stock": {
+    "caption": "Toshkentda mavjud",
+    "product": "Mahsulot",
+    "origin": "Kelib chiqishi",
+    "packaging": "Qadoq",
+    "available": "Mavjud",
+    "separateBatches": "alohida partiyalar",
+    "cartons": "Karton qutilar, {min}–{max} kg",
+    "footnote": "Toshkent boʻylab yetkazib berish. Ulgurji narx — soʻrov boʻyicha.",
+    "updated": "Qoldiq {date} holatiga",
+    "requestPrice": "Narxni soʻrash"
+  },
+  "products": {
+    "title": "Mahsulotlar",
+    "lead": "Ikki turdagi mahsulot mavjud. Har bir partiyaning kelib chiqishi buyurtmadan oldin maʼlum.",
+    "items": {
+      "chicken-breast-fillet": {
+        "name": "Muzlatilgan tovuq koʻkrak filesi",
+        "short": "Tovuq koʻkrak filesi",
+        "description": "Ishlab chiqaruvchilar, distribyutorlar va HoReCa taʼminotchilari uchun karton qutilardagi muzlatilgan tovuq koʻkrak filesi.",
+        "imageAlt": "Qora likopchadagi xom tovuq koʻkrak filesi"
+      },
+      "chicken-skin": {
+        "name": "Muzlatilgan tovuq terisi",
+        "short": "Tovuq terisi",
+        "description": "Karton qutilardagi muzlatilgan tovuq terisi — kolbasa va goʻshtni qayta ishlash korxonalari uchun xomashyo.",
+        "imageAlt": "Muzlatilgan tovuq terisi"
+      }
+    },
+    "labels": {
+      "available": "Mavjud miqdor",
+      "origin": "Ishlab chiqarilgan mamlakat",
+      "packaging": "Qadoq",
+      "delivery": "Yetkazib berish",
+      "price": "Ulgurji narx"
+    },
+    "values": {
+      "separateBatches": "alohida partiyalar",
+      "cartons": "Karton qutilar, {min}–{max} kg",
+      "deliveryTashkent": "Toshkent boʻylab",
+      "priceOnRequest": "Soʻrov boʻyicha",
+      "pricePerKg": "1 kg uchun {amount} {currency}"
+    },
+    "illustrative": "Tasviriy surat",
+    "noPhoto": "Partiya suratlarini soʻrov boʻyicha yuboramiz",
+    "batchesTitle": "Partiyalar va tavsiflar",
+    "batch": "Partiya · {country}",
+    "allBatches": "Barcha partiyalar",
+    "specsOnRequest": "Partiya tavsiflarini soʻrov boʻyicha, hujjatlar bilan birga taqdim etamiz.",
+    "specs": {
+      "manufacturer": "Ishlab chiqaruvchi",
+      "productionDate": "Ishlab chiqarilgan sana",
+      "shelfLife": "Yaroqlilik muddati",
+      "storageTemperature": "Saqlash harorati",
+      "glazing": "Muz qoplami (glazur)",
+      "fatContent": "Yogʻ miqdori",
+      "grade": "Navi",
+      "freezingMethod": "Muzlatish usuli",
+      "pieceWeight": "Boʻlak vazni",
+      "quantity": "Partiya hajmi"
+    }
+  },
+  "about": {
+    "title": "Nega biz bilan ishlashadi",
+    "lead": "{brand} — Toshkentdagi muzlatilgan tovuq mahsulotlarining ulgurji yetkazib beruvchisi. Ishlab chiqaruvchilar, distribyutorlar va HoReCa taʼminotchilari bilan ishlaymiz.",
+    "items": [
+      {
+        "title": "Ulgurji hajmlar",
+        "text": "Mahsulot tonnalab mavjud; 10–20 kg li qutilarda joʻnatiladi."
+      },
+      {
+        "title": "Kelib chiqishi boʻyicha alohida partiyalar",
+        "text": "Turkiya va Belarus mahsulotlari alohida partiyalarda. Kelib chiqishini buyurtmadan oldin bilasiz."
+      },
+      {
+        "title": "Toshkent boʻylab yetkazib berish",
+        "text": "Shahar ichida yetkazib berishni tashkil qilamiz. Shartlar alohida kelishiladi."
+      },
+      {
+        "title": "Mahsulot hujjatlari",
+        "text": "Partiya boʻyicha mavjud hujjatlarni soʻrov boʻyicha taqdim etamiz. Tarkibi har bir partiya uchun aniqlanadi."
+      },
+      {
+        "title": "Toʻgʻridan-toʻgʻri aloqa",
+        "text": "Soʻrovlarga bevosita javob beramiz — telefon va messenjerlar orqali."
+      },
+      {
+        "title": "Uzoq muddatli hamkorlik",
+        "text": "Ishlab chiqaruvchilar va distribyutorlar uchun muntazam yetkazib berishga tayyormiz."
+      }
+    ]
+  },
+  "industries": {
+    "title": "Kimlarga yetkazib beramiz",
+    "lead": "Koʻkrak filesi va teri turli maqsadlar uchun xomashyo. Quyida sohalar boʻyicha odatiy qoʻllanilishi keltirilgan.",
+    "note": "Qoʻllanilishi yoʻnalish sifatida koʻrsatilgan. Retsepturangiz va talablaringizga mosligini partiya hujjatlari va namunasi asosida oʻzingiz belgilaysiz.",
+    "items": {
+      "sausage": {
+        "title": "Kolbasa ishlab chiqarish",
+        "text": "File va teri qaynatilgan kolbasa va sosiskalar retsepturasida xomashyo sifatida ishlatilishi mumkin."
+      },
+      "processing": {
+        "title": "Goʻshtni qayta ishlash",
+        "text": "Qiyma, maydalangan mahsulotlar va keyingi qayta ishlash uchun xomashyo."
+      },
+      "semiFinished": {
+        "title": "Yarim tayyor mahsulotlar ishlab chiqarish",
+        "text": "File — naggets, kotlet va panirovkali mahsulotlar uchun; teri — qiyma aralashmalari tarkibiy qismi sifatida."
+      },
+      "distribution": {
+        "title": "Ulgurji distribyutsiya",
+        "text": "10–20 kg li qutilar qayta sotish va buyurtmalarni jamlash uchun qulay."
+      },
+      "horeca": {
+        "title": "HoReCa",
+        "text": "Restoran, kafe, oshxona va keytering taʼminotchilari uchun koʻkrak filesi."
+      }
+    }
+  },
+  "documents": {
+    "title": "Hujjatlar",
+    "lead": "Muayyan partiya boʻyicha mavjud hujjatlarni boʻlajak xaridorlarga soʻrov boʻyicha — bitimdan oldin taqdim etamiz.",
+    "note": "Hujjatlar tarkibi partiyaga bogʻliq va joʻnatishdan oldin tasdiqlanadi.",
+    "onRequest": "Soʻrov boʻyicha",
+    "download": "PDF yuklab olish",
+    "items": {
+      "veterinary": {
+        "title": "Veterinariya hujjatlari",
+        "text": "Partiyaga ilova qilinadigan veterinariya hujjatlari."
+      },
+      "customs": {
+        "title": "Bojxona deklaratsiyasi",
+        "text": "Importni bojxonada rasmiylashtirish toʻgʻrisidagi maʼlumotlar."
+      },
+      "origin": {
+        "title": "Kelib chiqish sertifikati",
+        "text": "Partiya ishlab chiqarilgan mamlakatni tasdiqlovchi hujjat."
+      },
+      "quality": {
+        "title": "Sifat va laboratoriya hujjatlari",
+        "text": "Sifat hujjatlari va laboratoriya tekshiruvlari natijalari — mavjud boʻlsa."
+      },
+      "labeling": {
+        "title": "Markirovka va partiya maʼlumotlari",
+        "text": "Yorliq, partiya raqami va qadoqdagi maʼlumotlar."
+      }
+    }
+  },
+  "delivery": {
+    "title": "Toshkent boʻylab ulgurji yetkazib berish",
+    "lead": "Yetkazib berish shartlarini hajmingiz va jadvalingizga moslab kelishamiz.",
+    "items": [
+      {
+        "title": "Ulgurji partiyalar",
+        "text": "Mahsulot ulgurji partiyalarda taklif etiladi."
+      },
+      {
+        "title": "Karton qadoq",
+        "text": "10–20 kg li karton qutilarda qadoqlangan."
+      },
+      {
+        "title": "Toshkent boʻylab",
+        "text": "Yetkazib berishni Toshkent hududida tashkil etish mumkin."
+      },
+      {
+        "title": "Alohida shartlar",
+        "text": "Yetkazib berish muddati va shartlari har bir buyurtma uchun alohida kelishiladi."
+      }
+    ],
+    "nationwide": "Oʻzbekistonning boshqa hududlariga yetkazib berish — kelishuv asosida."
+  },
+  "contact": {
+    "title": "Ulgurji narxni soʻrash",
+    "lead": "Mahsulot va hajmni koʻrsating — narx va yetkazib berish shartlari bilan javob beramiz.",
+    "directTitle": "Bevosita bogʻlanish",
+    "whatsapp": "WhatsApp orqali yozish",
+    "telegram": "Telegram orqali yozish",
+    "phone": "Telefon",
+    "email": "Elektron pochta",
+    "location": "Toshkent, Oʻzbekiston",
+    "form": {
+      "name": "Ism",
+      "company": "Kompaniya nomi",
+      "phone": "Telefon raqami",
+      "phoneHint": "Mamlakat kodi bilan, masalan +998 90 123 45 67",
+      "telegram": "Telegram",
+      "optional": "ixtiyoriy",
+      "product": "Mahsulot",
+      "productPlaceholder": "Mahsulotni tanlang",
+      "both": "Ikkala mahsulot",
+      "quantity": "Hajm, kg",
+      "quantityHint": "Mavjud: {qty} kg",
+      "message": "Xabar",
+      "messagePlaceholder": "Kerakli ishlab chiqaruvchi mamlakat, muddat, yetkazib berish manzili",
+      "submit": "Soʻrov yuborish",
+      "submitting": "Yuborilmoqda…",
+      "viaWhatsapp": "Soʻrov tayyor matn bilan WhatsAppda ochiladi — faqat “Yuborish” tugmasini bosasiz.",
+      "viaTelegram": "Soʻrov tayyor matn bilan Telegramda ochiladi — faqat “Yuborish” tugmasini bosasiz.",
+      "requiredNote": "“Ixtiyoriy” deb belgilanmagan maydonlar toʻldirilishi shart.",
+      "errors": {
+        "nameRequired": "Ismingizni kiriting.",
+        "companyRequired": "Kompaniya nomini kiriting.",
+        "phoneInvalid": "Telefon raqamini mamlakat kodi bilan kiriting, masalan +998 90 123 45 67.",
+        "telegramInvalid": "Telegram foydalanuvchi nomi: lotin harflari, raqamlar va “_”, kamida 5 belgi.",
+        "productRequired": "Mahsulotni tanlang.",
+        "quantityInvalid": "Hajmni kilogrammda, noldan katta son bilan kiriting.",
+        "tooLong": "Matn juda uzun. Iltimos, qisqartiring."
+      },
+      "success": {
+        "title": "Soʻrov tayyor",
+        "whatsapp": "Soʻrovingiz matni bilan WhatsAppni ochdik. Messenjerda “Yuborish” tugmasini bosing.",
+        "telegram": "Soʻrovingiz matni bilan Telegramni ochdik. Messenjerda “Yuborish” tugmasini bosing.",
+        "endpoint": "Soʻrov yuborildi. Koʻrsatilgan telefon raqami orqali siz bilan bogʻlanamiz.",
+        "openAgain": "Qayta ochish",
+        "newInquiry": "Yangi soʻrov"
+      },
+      "error": {
+        "title": "Soʻrov yuborilmadi",
+        "notConfigured": "Soʻrovlarni qabul qilish kanali hali sozlanmagan. Iltimos, keyinroq urinib koʻring.",
+        "network": "Soʻrovni yuborib boʻlmadi. Internet aloqasini tekshirib, qayta urinib koʻring.",
+        "retry": "Qayta urinish"
+      }
+    }
+  },
+  "inquiryMessage": {
+    "greeting": "Assalomu alaykum! {brand} saytidan ulgurji narx boʻyicha soʻrov.",
+    "product": "Mahsulot",
+    "quantity": "Hajm",
+    "company": "Kompaniya",
+    "name": "Ism",
+    "phone": "Telefon",
+    "telegram": "Telegram",
+    "message": "Xabar",
+    "quick": "Assalomu alaykum! Muzlatilgan tovuq mahsulotlarini ulgurji xarid qilish boʻyicha murojaat qilyapman."
+  },
+  "footer": {
+    "description": "Toshkentda ishlab chiqaruvchilar, distribyutorlar va HoReCa uchun muzlatilgan tovuq mahsulotlarini ulgurji yetkazib berish.",
+    "navTitle": "Boʻlimlar",
+    "productsTitle": "Mahsulotlar",
+    "contactTitle": "Aloqa",
+    "socialTitle": "Ijtimoiy tarmoqlar",
+    "viaForm": "Soʻrov shakli",
+    "rights": "© {year} {brand}. Barcha huquqlar himoyalangan."
+  },
+  "notFound": {
+    "title": "Sahifa topilmadi",
+    "text": "Bu manzilda sahifa yoʻq. Bosh sahifada mahsulotlar va soʻrov shakli bor.",
+    "home": "Bosh sahifaga"
+  }
+}

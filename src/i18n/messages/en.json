@@ -1,0 +1,296 @@
+{
+  "meta": {
+    "title": "{brand} — Wholesale Frozen Poultry Supply in Tashkent, Uzbekistan",
+    "description": "Wholesale in Tashkent: frozen chicken breast fillet and frozen chicken skin. Batches from Turkey and Belarus, 10–20 kg cartons, delivery within Tashkent. Price on request.",
+    "ogAlt": "Warehouse racking with palletised cartons"
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "mainNav": "Main navigation",
+    "footerNav": "Footer navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menuTitle": "Menu",
+    "language": "Site language",
+    "homeLink": "{brand} — home",
+    "applies": "applies"
+  },
+  "languages": {
+    "ru": "Русский",
+    "uz": "Oʻzbekcha",
+    "en": "English"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About Us",
+    "documents": "Documents",
+    "contact": "Contact"
+  },
+  "cta": {
+    "requestPrice": "Request Wholesale Price",
+    "viewProducts": "View Products",
+    "requestDetails": "Request Product Details",
+    "requestDocuments": "Request Documents"
+  },
+  "countries": {
+    "TR": "Turkey",
+    "BY": "Belarus"
+  },
+  "units": {
+    "kg": "kg"
+  },
+  "hero": {
+    "title": "Wholesale Frozen Poultry Supply in Uzbekistan",
+    "subtitle": "Reliable wholesale supply of frozen chicken breast fillet and chicken skin for food manufacturers, distributors, and HoReCa businesses."
+  },
+  "stock": {
+    "caption": "In stock in Tashkent",
+    "product": "Product",
+    "origin": "Origin",
+    "packaging": "Packaging",
+    "available": "Available",
+    "separateBatches": "separate batches",
+    "cartons": "Carton boxes, {min}–{max} kg",
+    "footnote": "Delivery within Tashkent. Wholesale price on request.",
+    "updated": "Stock as of {date}",
+    "requestPrice": "Request price"
+  },
+  "products": {
+    "title": "Products",
+    "lead": "Two items in stock. The origin of every batch is known before you order.",
+    "items": {
+      "chicken-breast-fillet": {
+        "name": "Frozen Chicken Breast Fillet",
+        "short": "Chicken Breast Fillet",
+        "description": "Frozen chicken breast fillet in carton boxes for manufacturers, distributors and HoReCa suppliers.",
+        "imageAlt": "Raw chicken breast fillets on a dark plate"
+      },
+      "chicken-skin": {
+        "name": "Frozen Chicken Skin",
+        "short": "Chicken Skin",
+        "description": "Frozen chicken skin in carton boxes, a raw material for sausage and meat-processing plants.",
+        "imageAlt": "Frozen chicken skin"
+      }
+    },
+    "labels": {
+      "available": "Available stock",
+      "origin": "Country of origin",
+      "packaging": "Packaging",
+      "delivery": "Delivery",
+      "price": "Wholesale price"
+    },
+    "values": {
+      "separateBatches": "separate batches",
+      "cartons": "Carton boxes, {min}–{max} kg",
+      "deliveryTashkent": "Within Tashkent",
+      "priceOnRequest": "On request",
+      "pricePerKg": "{amount} {currency} per kg"
+    },
+    "illustrative": "Illustrative photo",
+    "noPhoto": "Batch photos sent on request",
+    "batchesTitle": "Batches and specifications",
+    "batch": "Batch · {country}",
+    "allBatches": "All batches",
+    "specsOnRequest": "Batch specifications are provided on request, together with the documents.",
+    "specs": {
+      "manufacturer": "Manufacturer",
+      "productionDate": "Production date",
+      "shelfLife": "Shelf life",
+      "storageTemperature": "Storage temperature",
+      "glazing": "Glazing",
+      "fatContent": "Fat content",
+      "grade": "Grade",
+      "freezingMethod": "Freezing method",
+      "pieceWeight": "Piece weight",
+      "quantity": "Batch quantity"
+    }
+  },
+  "about": {
+    "title": "Why Work With Us",
+    "lead": "{brand} is a wholesale supplier of frozen poultry products in Tashkent. We work with manufacturers, distributors and HoReCa suppliers.",
+    "items": [
+      {
+        "title": "Wholesale quantities",
+        "text": "Stock is held by the tonne and shipped in 10–20 kg cartons."
+      },
+      {
+        "title": "Separate origin batches",
+        "text": "Turkey and Belarus are kept as separate batches. You know the origin before you order."
+      },
+      {
+        "title": "Delivery within Tashkent",
+        "text": "We arrange delivery inside the city. Terms are agreed individually."
+      },
+      {
+        "title": "Product documentation",
+        "text": "Documents available for a batch are provided on request. The set is confirmed batch by batch."
+      },
+      {
+        "title": "Direct communication",
+        "text": "We answer inquiries directly, by phone and messenger."
+      },
+      {
+        "title": "Long-term cooperation",
+        "text": "We are open to regular supply for manufacturers and distributors."
+      }
+    ]
+  },
+  "industries": {
+    "title": "Industries We Serve",
+    "lead": "Breast fillet and skin are raw materials for different jobs. Typical uses by industry are listed below.",
+    "note": "Uses are given for orientation. Suitability for your recipe and requirements is yours to decide, from the batch documents and a sample.",
+    "items": {
+      "sausage": {
+        "title": "Sausage production",
+        "text": "Fillet and skin can be used as raw material in recipes for cooked sausages and frankfurters."
+      },
+      "processing": {
+        "title": "Meat processing",
+        "text": "Raw material for minced meat, chopped products and further processing."
+      },
+      "semiFinished": {
+        "title": "Semi-finished food manufacturing",
+        "text": "Fillet for nuggets, cutlets and breaded products; skin as a component of minced blends."
+      },
+      "distribution": {
+        "title": "Wholesale distribution",
+        "text": "Cartons of 10–20 kg are convenient for resale and for picking orders."
+      },
+      "horeca": {
+        "title": "HoReCa",
+        "text": "Breast fillet for suppliers to restaurants, cafés, canteens and catering."
+      }
+    }
+  },
+  "documents": {
+    "title": "Documents",
+    "lead": "Documents available for a specific batch are provided to prospective buyers on request, before a deal.",
+    "note": "The set depends on the batch and is confirmed before shipment.",
+    "onRequest": "On request",
+    "download": "Download PDF",
+    "items": {
+      "veterinary": {
+        "title": "Veterinary documents",
+        "text": "Veterinary accompanying documents for the batch."
+      },
+      "customs": {
+        "title": "Customs declaration",
+        "text": "Details of import customs clearance."
+      },
+      "origin": {
+        "title": "Certificate of origin",
+        "text": "Confirmation of the batch's country of origin."
+      },
+      "quality": {
+        "title": "Quality and laboratory documents",
+        "text": "Quality documents and laboratory test results, where available."
+      },
+      "labeling": {
+        "title": "Product labeling and batch information",
+        "text": "Label, batch number and details from the packaging."
+      }
+    }
+  },
+  "delivery": {
+    "title": "Wholesale Delivery in Tashkent",
+    "lead": "Supply terms are agreed around your volume and schedule.",
+    "items": [
+      {
+        "title": "Wholesale lots",
+        "text": "Products are offered in wholesale quantities."
+      },
+      {
+        "title": "Carton packaging",
+        "text": "Packed in cartons of 10–20 kg."
+      },
+      {
+        "title": "Within Tashkent",
+        "text": "Delivery can be arranged within Tashkent."
+      },
+      {
+        "title": "Individual terms",
+        "text": "Delivery times and terms are agreed separately for each order."
+      }
+    ],
+    "nationwide": "Delivery to other regions of Uzbekistan by arrangement."
+  },
+  "contact": {
+    "title": "Request Wholesale Price",
+    "lead": "Tell us the product and the quantity. We will reply with a price and supply terms.",
+    "directTitle": "Contact us directly",
+    "whatsapp": "Message on WhatsApp",
+    "telegram": "Message on Telegram",
+    "phone": "Phone",
+    "email": "Email",
+    "location": "Tashkent, Uzbekistan",
+    "form": {
+      "name": "Name",
+      "company": "Company name",
+      "phone": "Phone number",
+      "phoneHint": "With country code, e.g. +998 90 123 45 67",
+      "telegram": "Telegram username",
+      "optional": "optional",
+      "product": "Product of interest",
+      "productPlaceholder": "Select a product",
+      "both": "Both products",
+      "quantity": "Requested quantity, kg",
+      "quantityHint": "Available: {qty} kg",
+      "message": "Message",
+      "messagePlaceholder": "Preferred origin, timing, delivery address",
+      "submit": "Send inquiry",
+      "submitting": "Sending…",
+      "viaWhatsapp": "Your inquiry opens in WhatsApp with the text filled in. You only need to press Send.",
+      "viaTelegram": "Your inquiry opens in Telegram with the text filled in. You only need to press Send.",
+      "requiredNote": "Fields not marked optional are required.",
+      "errors": {
+        "nameRequired": "Enter your name.",
+        "companyRequired": "Enter your company name.",
+        "phoneInvalid": "Enter a phone number with country code, e.g. +998 90 123 45 67.",
+        "telegramInvalid": "Telegram username: Latin letters, digits and “_”, at least 5 characters.",
+        "productRequired": "Select a product.",
+        "quantityInvalid": "Enter the quantity in kilograms as a number above zero.",
+        "tooLong": "This text is too long. Please shorten it."
+      },
+      "success": {
+        "title": "Inquiry ready",
+        "whatsapp": "We opened WhatsApp with your inquiry. Press Send in the messenger.",
+        "telegram": "We opened Telegram with your inquiry. Press Send in the messenger.",
+        "endpoint": "Inquiry sent. We will contact you on the phone number you gave.",
+        "openAgain": "Open again",
+        "newInquiry": "New inquiry"
+      },
+      "error": {
+        "title": "Inquiry not sent",
+        "notConfigured": "The inquiry channel is not set up yet. Please come back later.",
+        "network": "We could not send the inquiry. Check your connection and try again.",
+        "retry": "Try again"
+      }
+    }
+  },
+  "inquiryMessage": {
+    "greeting": "Hello! Wholesale price inquiry from the {brand} website.",
+    "product": "Product",
+    "quantity": "Quantity",
+    "company": "Company",
+    "name": "Name",
+    "phone": "Phone",
+    "telegram": "Telegram",
+    "message": "Message",
+    "quick": "Hello! I am interested in wholesale supply of frozen poultry products."
+  },
+  "footer": {
+    "description": "Wholesale supply of frozen poultry products in Tashkent for manufacturers, distributors and HoReCa.",
+    "navTitle": "Sections",
+    "productsTitle": "Products",
+    "contactTitle": "Contact",
+    "socialTitle": "Social",
+    "viaForm": "Inquiry form",
+    "rights": "© {year} {brand}. All rights reserved."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "There is no page at this address. The home page has the products and the inquiry form.",
+    "home": "Back to home"
+  }
+}

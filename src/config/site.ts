@@ -1,0 +1,63 @@
+/**
+ * Business information in one place.
+ *
+ * Anything set to `null` is a placeholder: the site hides it until a real value
+ * is filled in. Nothing here is invented, so fill these in before launch.
+ * Contact values can also come from environment variables (see .env.example).
+ */
+
+function env(value: string | undefined): string | null {
+  const trimmed = value?.trim();
+  return trimmed ? trimmed : null;
+}
+
+export const siteConfig = {
+  /** Working name. Change it here and it changes across the whole site. */
+  name: "Poultry Trade",
+
+  /** Production address without a trailing slash. Used for canonical URLs, sitemap and Open Graph. */
+  url: env(process.env.NEXT_PUBLIC_SITE_URL) ?? "http://localhost:3000",
+
+  location: {
+    city: "Tashkent",
+    countryCode: "UZ",
+    /** Street address. Shown and added to structured data only when filled in. */
+    streetAddress: null as string | null,
+  },
+
+  contact: {
+    /** International format, e.g. "+998901234567". */
+    phone: env(process.env.NEXT_PUBLIC_CONTACT_PHONE),
+    /** WhatsApp number in international format, e.g. "+998901234567". */
+    whatsapp: env(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER),
+    /** Telegram username without "@", e.g. "poultrytrade". */
+    telegram: env(process.env.NEXT_PUBLIC_TELEGRAM_USERNAME),
+    email: env(process.env.NEXT_PUBLIC_CONTACT_EMAIL),
+  },
+
+  /** Full profile URLs. */
+  social: {
+    telegramChannel: null as string | null,
+    instagram: null as string | null,
+    facebook: null as string | null,
+    linkedin: null as string | null,
+  },
+
+  inquiry: {
+    /**
+     * Backend endpoint that accepts the inquiry as a JSON POST.
+     * While it is `null` the form opens WhatsApp (or Telegram) with the inquiry text prefilled.
+     */
+    endpoint: env(process.env.NEXT_PUBLIC_INQUIRY_ENDPOINT),
+  },
+
+  delivery: {
+    /** Set to true only if delivery outside Tashkent is really offered. */
+    nationwide: false,
+  },
+
+  /** Date the stock figures were last checked, "YYYY-MM-DD". Shown under the stock table when set. */
+  stockUpdatedAt: null as string | null,
+} as const;
+
+export type SiteConfig = typeof siteConfig;

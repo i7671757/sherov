@@ -1,0 +1,111 @@
+# Poultry Trade — wholesale frozen poultry website
+
+A B2B lead-generation landing site for a frozen poultry wholesale supplier in Tashkent. Three languages (Russian by default, Uzbek Latin, English), two products, and an inquiry form that opens WhatsApp or Telegram with the request prefilled.
+
+"Poultry Trade" is a working name. Change it in `src/config/site.ts` and it changes everywhere.
+
+## Stack
+
+Next.js 16 (App Router), TypeScript, Tailwind CSS 4, shadcn/ui on Base UI, Lucide icons, React Hook Form + Zod. Translations are plain JSON dictionaries loaded per language, following the Next.js internationalization guide; there is no separate i18n library.
+
+## Run locally
+
+Requires Node.js 20.9 or newer.
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000. The root address redirects to `/ru`, `/uz` or `/en`.
+
+| Command | What it does |
+|---|---|
+| `npm run dev` | Development server with live reload |
+| `npm run build` | Production build |
+| `npm run start` | Serve the production build |
+| `npm run typecheck` | Generate route types and run TypeScript |
+| `npm run lint` | ESLint |
+
+## Before launch: information to fill in
+
+Nothing below is invented on the site. Each item is hidden or shown as a placeholder until you provide it.
+
+| What | Where |
+|---|---|
+| WhatsApp number (the form does not work without this or a Telegram username) | `.env.local` or `src/config/site.ts` |
+| Telegram username, phone, email | `.env.local` or `src/config/site.ts` |
+| Production domain, for canonical URLs, sitemap and Open Graph | `NEXT_PUBLIC_SITE_URL` |
+| Street address | `src/config/site.ts` → `location.streetAddress` |
+| Social links | `src/config/site.ts` → `social` |
+| Date the stock figures were last checked | `src/config/site.ts` → `stockUpdatedAt` |
+| Final business name | `src/config/site.ts` → `name` |
+| Quantity per origin batch (Turkey, Belarus) | `src/config/products.ts` → `batches[].stockKg` |
+| Technical specifications: manufacturer, production date, shelf life, storage temperature, glazing, fat content, grade | `src/config/products.ts` → `specs` |
+| Wholesale price, if you decide to publish it | `src/config/products.ts` → `pricePerKg` |
+| Real product photographs (see Photographs below) | `public/images` and `src/config/products.ts` → `image` |
+| PDF documents | `public/documents` and `src/config/documents.ts` |
+| Confirmation of the "Industries We Serve" wording | `src/i18n/messages/*.json` → `industries` |
+
+Copy `.env.example` to `.env.local` to set the contact values without editing code.
+
+## Updating content
+
+- **Stock, origins, packaging, price, specifications:** `src/config/products.ts`. A specification row appears on the site only when its value is filled in.
+- **Contacts and business details:** `src/config/site.ts`.
+- **Documents:** put the PDF in `public/documents`, then set `file` for that category in `src/config/documents.ts`. The row changes from "on request" to a download link.
+- **Text:** `src/i18n/messages/ru.json`, `uz.json`, `en.json`. The three files must keep the same keys; Russian is the source.
+- **Delivery outside Tashkent:** set `delivery.nationwide` to `true` in `src/config/site.ts` only if it is really offered.
+
+## How the inquiry form sends
+
+The form picks a channel from the configuration, in this order:
+
+1. `NEXT_PUBLIC_INQUIRY_ENDPOINT`, if set: the inquiry is sent there as a JSON POST.
+2. WhatsApp, if a number is set: opens `wa.me` with the inquiry text.
+3. Telegram, if a username is set: opens `t.me` with the inquiry text.
+4. Nothing set: the form shows a notice and the send button is disabled.
+
+Spam protection is a hidden honeypot field. The place to verify a captcha token is marked in `src/components/forms/inquiry-form.tsx`.
+
+## Photographs
+
+Both photographs are free stock images from Unsplash, used as stand-ins:
+
+- `public/images/hero-warehouse.jpg` — warehouse racking, photo by Arum Visuals.
+- `public/images/chicken-breast-fillet.jpg` — raw chicken breast fillets, photo by Philippe Zuber, cropped. It is captioned "Illustrative photo" on the site.
+
+Neither shows the actual product or premises. Replace them with real photographs, then set `illustrative: false` for the fillet in `src/config/products.ts`. The chicken skin card shows a text panel because no honest stock photograph of that product was found; add `image` for it the same way.
+
+## Project structure
+
+```
+src/
+  app/
+    [locale]/        layout, page, not-found
+    globals.css      design tokens and base styles
+    sitemap.ts, robots.ts, icon.svg
+  components/
+    layout/          header, footer, language switcher, mobile menu
+    sections/        hero, products, about, industries, documents, delivery, contact
+    products/        stock sheet, product card
+    forms/           inquiry form
+    ui/              shadcn/ui primitives
+  config/            site, products, documents
+  i18n/              language config and message files
+  lib/               formatting, inquiry text and links, validation
+  types/
+  proxy.ts           language redirect for paths without a prefix
+```
+
+## Deploy
+
+**Vercel:** import the repository, add the environment variables from `.env.example`, deploy. No other settings are needed.
+
+**Any Node.js host:** set the environment variables, then run `npm ci`, `npm run build` and `npm run start`. The `NEXT_PUBLIC_*` values are read at build time, so rebuild after changing them.
+
+The language redirect in `src/proxy.ts` needs a Node.js or edge runtime, so the site cannot be exported as plain static files without replacing it.
+
+## Checks done
+
+Production build, TypeScript and ESLint pass (ESLint reports two warnings, no errors). Lighthouse on mobile scored 100 for accessibility, best practices and SEO. Loading speed has not been measured.
