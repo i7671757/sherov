@@ -52,7 +52,7 @@ export function SiteHeader({ locale, t }: { locale: Locale; t: Messages }) {
         <a
           href={cta.href}
           className={cn(
-            buttonVariants({ variant: "ice", size: "sm" }),
+            buttonVariants({ variant: "brand", size: "sm" }),
             "hidden md:inline-flex",
           )}
         >

@@ -351,6 +351,7 @@ export function InquiryForm({
       <div className="mt-7 flex flex-col gap-x-6 gap-y-3 sm:flex-row sm:items-center">
         <Button
           type="submit"
+          variant="brand"
           size="lg"
           disabled={isSubmitting || channel === "none"}
           className="w-full sm:w-auto"

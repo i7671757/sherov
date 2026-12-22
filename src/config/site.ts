@@ -12,8 +12,8 @@ function env(value: string | undefined): string | null {
 }
 
 export const siteConfig = {
-  /** Working name. Change it here and it changes across the whole site. */
-  name: "Poultry Trade",
+  /** Business name. Change it here and it changes across the whole site. */
+  name: "Sherov",
 
   /** Production address without a trailing slash. Used for canonical URLs, sitemap and Open Graph. */
   url: env(process.env.NEXT_PUBLIC_SITE_URL) ?? "http://localhost:3000",
@@ -30,7 +30,7 @@ export const siteConfig = {
     phone: env(process.env.NEXT_PUBLIC_CONTACT_PHONE),
     /** WhatsApp number in international format, e.g. "+998901234567". */
     whatsapp: env(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER),
-    /** Telegram username without "@", e.g. "poultrytrade". */
+    /** Telegram username without "@", e.g. "sherov". */
     telegram: env(process.env.NEXT_PUBLIC_TELEGRAM_USERNAME),
     email: env(process.env.NEXT_PUBLIC_CONTACT_EMAIL),
   },

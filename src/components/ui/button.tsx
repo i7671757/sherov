@@ -14,7 +14,8 @@ const buttonVariants = cva(
         /** Navy on light grounds. */
         default:
           "bg-primary text-primary-foreground hover:bg-navy-800",
-        /** The primary action on navy fields. */
+        /** The primary action: the logo red, on navy and on light grounds. */
+        brand: "bg-brand-red text-white hover:bg-brand-red-strong",
         ice: "bg-ice text-navy-950 hover:bg-ice-strong",
         outline:
           "border-navy-900/25 bg-transparent text-navy-900 hover:border-navy-900 hover:bg-navy-900 hover:text-on-navy",

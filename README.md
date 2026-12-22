@@ -1,8 +1,8 @@
-# Poultry Trade — wholesale frozen poultry website
+# Sherov — wholesale frozen poultry website
 
 A B2B lead-generation landing site for a frozen poultry wholesale supplier in Tashkent. Three languages (Russian by default, Uzbek Latin, English), two products, and an inquiry form that opens WhatsApp or Telegram with the request prefilled.
 
-"Poultry Trade" is a working name. Change it in `src/config/site.ts` and it changes everywhere.
+The business name is "Sherov". Change it in `src/config/site.ts` and it changes everywhere.
 
 ## Stack
 
@@ -83,7 +83,7 @@ src/
   app/
     [locale]/        layout, page, not-found
     globals.css      design tokens and base styles
-    sitemap.ts, robots.ts, icon.svg
+    sitemap.ts, robots.ts, icon.png, apple-icon.png
   components/
     layout/          header, footer, language switcher, mobile menu
     sections/        hero, products, about, industries, documents, delivery, contact

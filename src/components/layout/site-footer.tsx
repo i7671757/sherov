@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 import { products } from "@/config/products";
 import { siteConfig } from "@/config/site";
 import type { Messages } from "@/i18n/get-messages";
@@ -6,7 +8,6 @@ import { phoneUrl, telegramUrl, whatsappUrl } from "@/lib/inquiry";
 
 import { CurrentYear } from "./current-year";
 import { navLinks } from "./site-header";
-import { Wordmark } from "./wordmark";
 
 const linkClass =
   "inline-flex min-h-11 items-center text-on-navy-muted md:min-h-9 transition-colors duration-150 hover:text-on-navy";
@@ -36,8 +37,19 @@ export function SiteFooter({ t }: { t: Messages }) {
     <footer className="on-navy bg-navy-950 text-on-navy">
       <div className="container-page grid gap-x-10 gap-y-12 py-16 md:grid-cols-2 lg:grid-cols-[minmax(0,1.6fr)_repeat(3,minmax(0,1fr))] lg:py-20">
         <div className="max-w-sm">
-          <Wordmark href="#top" label={t.a11y.homeLink} />
-          <p className="mt-4 text-on-navy-muted">{t.footer.description}</p>
+          <a
+            href="#top"
+            className="inline-block rounded-xl bg-white p-2"
+          >
+            <Image
+              src="/images/sherov-logo.png"
+              alt={fmt(t.a11y.homeLink, { brand: siteConfig.name })}
+              width={1400}
+              height={583}
+              className="h-auto w-60"
+            />
+          </a>
+          <p className="mt-5 text-on-navy-muted">{t.footer.description}</p>
         </div>
 
         <nav aria-label={t.a11y.footerNav}>

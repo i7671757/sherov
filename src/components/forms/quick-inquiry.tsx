@@ -257,6 +257,7 @@ export function QuickInquiry({
             {/* The top margin is the label's height, so the button sits on the field line. */}
             <Button
               type="submit"
+              variant="brand"
               disabled={isSubmitting}
               className="w-full sm:col-span-2 lg:col-span-1 lg:mt-[1.664rem]"
             >

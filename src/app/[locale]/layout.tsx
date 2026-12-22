@@ -71,10 +71,10 @@ export async function generateMetadata({
         .map((item) => openGraphLocales[item]),
       images: [
         {
-          url: "/images/hero-warehouse.jpg",
-          width: 2400,
-          height: 1600,
-          alt: t.meta.ogAlt,
+          url: "/images/og-sherov.jpg",
+          width: 1200,
+          height: 630,
+          alt: siteConfig.name,
         },
       ],
     },
@@ -82,7 +82,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: ["/images/hero-warehouse.jpg"],
+      images: ["/images/og-sherov.jpg"],
     },
     robots: { index: true, follow: true },
     formatDetection: { telephone: false },

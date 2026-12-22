@@ -133,7 +133,7 @@ export function MobileNav({ links, cta, labels, className }: Props) {
           <a
             href={cta.href}
             onClick={(event) => goTo(event, cta.href)}
-            className={cn(buttonVariants({ variant: "ice" }), "w-full")}
+            className={cn(buttonVariants({ variant: "brand" }), "w-full")}
           >
             {cta.label}
           </a>

@@ -37,7 +37,7 @@ export function Delivery({ t }: { t: Messages }) {
 
         <a
           href="#contact"
-          className={`${buttonVariants({ variant: "ice" })} mt-10 w-full sm:w-auto`}
+          className={`${buttonVariants({ variant: "brand" })} mt-10 w-full sm:w-auto`}
         >
           {t.cta.requestPrice}
         </a>

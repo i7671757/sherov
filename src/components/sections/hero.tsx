@@ -63,7 +63,7 @@ export function Hero({ locale, t }: { locale: Locale; t: Messages }) {
           >
             <a
               href="#contact"
-              className={cn(buttonVariants({ variant: "ice" }), "sm:h-14 sm:px-7 sm:text-lg")}
+              className={cn(buttonVariants({ variant: "brand" }), "sm:h-14 sm:px-7 sm:text-lg")}
             >
               {t.cta.requestPrice}
             </a>
