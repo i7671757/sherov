@@ -46,6 +46,7 @@ export function SiteFooter({ t }: { t: Messages }) {
               alt={fmt(t.a11y.homeLink, { brand: siteConfig.name })}
               width={1400}
               height={583}
+              sizes="240px"
               className="h-auto w-60"
             />
           </a>

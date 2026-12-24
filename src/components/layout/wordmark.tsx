@@ -34,6 +34,8 @@ export function Wordmark({
         alt=""
         width={443}
         height={512}
+        sizes="40px"
+        loading="eager"
         className="h-10 w-auto shrink-0 sm:h-11"
       />
       <span>

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "{brand} — Toshkentda muzlatilgan tovuq mahsulotlarini ulgurji yetkazib berish",
-    "description": "Toshkentda ulgurji savdo: muzlatilgan tovuq koʻkrak filesi va tovuq terisi. Turkiya va Belarusdan partiyalar, 10–20 kg karton qutilar, Toshkent boʻylab yetkazib berish. Narx soʻrov boʻyicha."
+    "title": "Tovuq filesi, terisi va farshi ulgurji, Toshkent — {brand}",
+    "description": "{fullName} — Toshkentda muzlatilgan tovuq toʻshi filesi, tovuq terisi va tovuq farshini ulgurji yetkazib beruvchi. Turkiya va Belarusdan partiyalar, 10–20 kg qutilar, Toshkent boʻylab yetkazib berish. Narx soʻrov boʻyicha."
   },
   "a11y": {
     "skipToContent": "Asosiy mazmunga oʻtish",
@@ -41,7 +41,7 @@
   },
   "hero": {
     "title": "Muzlatilgan tovuq mahsulotlarini ulgurji yetkazib berish",
-    "subtitle": "Oziq-ovqat ishlab chiqaruvchilar, distribyutorlar va HoReCa korxonalari uchun muzlatilgan tovuq koʻkrak filesi va tovuq terisini ishonchli ulgurji yetkazib berish."
+    "subtitle": "Oziq-ovqat ishlab chiqaruvchilar, distribyutorlar va HoReCa korxonalari uchun muzlatilgan tovuq toʻshi filesi, tovuq terisi va tovuq farshini ishonchli ulgurji yetkazib berish."
   },
   "quick": {
     "title": "Narxni tez soʻrash",
@@ -53,19 +53,25 @@
   },
   "products": {
     "title": "Mahsulotlar",
-    "lead": "Ikki turdagi mahsulot mavjud. Har bir partiyaning kelib chiqishi buyurtmadan oldin maʼlum.",
+    "lead": "Uch turdagi mahsulot. Har bir partiyaning kelib chiqishi buyurtmadan oldin maʼlum.",
     "items": {
       "chicken-breast-fillet": {
-        "name": "Muzlatilgan tovuq koʻkrak filesi",
-        "short": "Tovuq koʻkrak filesi",
-        "description": "Ishlab chiqaruvchilar, distribyutorlar va HoReCa taʼminotchilari uchun karton qutilardagi muzlatilgan tovuq koʻkrak filesi.",
-        "imageAlt": "Qora likopchadagi xom tovuq koʻkrak filesi"
+        "name": "Muzlatilgan tovuq toʻshi filesi",
+        "short": "Tovuq toʻshi filesi",
+        "description": "Ishlab chiqaruvchilar, distribyutorlar va HoReCa taʼminotchilari uchun karton qutilardagi muzlatilgan tovuq toʻshi filesi.",
+        "imageAlt": "Muzlatilgan tovuq toʻshi filesi"
       },
       "chicken-skin": {
         "name": "Muzlatilgan tovuq terisi",
         "short": "Tovuq terisi",
         "description": "Karton qutilardagi muzlatilgan tovuq terisi — kolbasa va goʻshtni qayta ishlash korxonalari uchun xomashyo.",
         "imageAlt": "Muzlatilgan tovuq terisi"
+      },
+      "chicken-mince": {
+        "name": "Muzlatilgan tovuq farshi",
+        "short": "Tovuq farshi",
+        "description": "Bloklardagi muzlatilgan Gedik tovuq farshi — kolbasa, goʻshtni qayta ishlash va yarim tayyor mahsulotlar ishlab chiqarish uchun xomashyo.",
+        "imageAlt": "Muzlatilgan tovuq farshi bloki"
       }
     },
     "labels": {
@@ -80,6 +86,7 @@
       "cartons": "Karton qutilar, {min}–{max} kg",
       "deliveryTashkent": "Toshkent boʻylab",
       "priceOnRequest": "Soʻrov boʻyicha",
+      "stockOnRequest": "Hajmi soʻrov boʻyicha",
       "pricePerKg": "1 kg uchun {amount} {currency}"
     },
     "illustrative": "Tasviriy surat",
@@ -133,7 +140,7 @@
   },
   "industries": {
     "title": "Kimlarga yetkazib beramiz",
-    "lead": "Koʻkrak filesi va teri turli maqsadlar uchun xomashyo. Quyida sohalar boʻyicha odatiy qoʻllanilishi keltirilgan.",
+    "lead": "Toʻsh filesi, teri va farsh turli maqsadlar uchun xomashyo. Quyida sohalar boʻyicha odatiy qoʻllanilishi keltirilgan.",
     "note": "Qoʻllanilishi yoʻnalish sifatida koʻrsatilgan. Retsepturangiz va talablaringizga mosligini partiya hujjatlari va namunasi asosida oʻzingiz belgilaysiz.",
     "items": {
       "sausage": {
@@ -154,7 +161,7 @@
       },
       "horeca": {
         "title": "HoReCa",
-        "text": "Restoran, kafe, oshxona va keytering taʼminotchilari uchun koʻkrak filesi."
+        "text": "Restoran, kafe, oshxona va keytering taʼminotchilari uchun toʻsh filesi."
       }
     }
   },
@@ -228,7 +235,7 @@
       "optional": "ixtiyoriy",
       "product": "Mahsulot",
       "productPlaceholder": "Mahsulotni tanlang",
-      "both": "Ikkala mahsulot",
+      "both": "Bir nechta mahsulot",
       "quantity": "Hajm, kg",
       "quantityHint": "Mavjud: {qty} kg",
       "message": "Xabar",

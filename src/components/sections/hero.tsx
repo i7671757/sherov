@@ -18,10 +18,11 @@ export function Hero({ locale, t }: { locale: Locale; t: Messages }) {
   const origins = [
     ...new Set(products.flatMap((product) => product.batches.map((batch) => batch.origin))),
   ];
+  const cartons = products.flatMap((product) => product.packagingKg ?? []);
   const facts = fmt(t.quick.facts, {
     origins: origins.map((origin) => t.countries[origin]).join(" / "),
-    min: Math.min(...products.map((product) => product.packagingKg.min)),
-    max: Math.max(...products.map((product) => product.packagingKg.max)),
+    min: Math.min(...cartons.map((carton) => carton.min)),
+    max: Math.max(...cartons.map((carton) => carton.max)),
   });
 
   return (

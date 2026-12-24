@@ -15,6 +15,9 @@ export const siteConfig = {
   /** Business name. Change it here and it changes across the whole site. */
   name: "Sherov",
 
+  /** Full name as written in the logo. Used in descriptions and structured data. */
+  fullName: "Sherov Meat Product",
+
   /** Production address without a trailing slash. Used for canonical URLs, sitemap and Open Graph. */
   url: env(process.env.NEXT_PUBLIC_SITE_URL) ?? "http://localhost:3000",
 
@@ -30,7 +33,7 @@ export const siteConfig = {
     phone: env(process.env.NEXT_PUBLIC_CONTACT_PHONE),
     /** WhatsApp number in international format, e.g. "+998901234567". */
     whatsapp: env(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER),
-    /** Telegram username without "@", e.g. "sherov". */
+    /** Telegram username without "@", e.g. "sherov", or the account's phone number, e.g. "+998901234567". */
     telegram: env(process.env.NEXT_PUBLIC_TELEGRAM_USERNAME),
     email: env(process.env.NEXT_PUBLIC_CONTACT_EMAIL),
   },
@@ -46,6 +49,7 @@ export const siteConfig = {
   inquiry: {
     /**
      * Backend endpoint that accepts the inquiry as a JSON POST.
+     * Set it to "/api/inquiry" to deliver inquiries to Telegram through a bot.
      * While it is `null` the form opens WhatsApp (or Telegram) with the inquiry text prefilled.
      */
     endpoint: env(process.env.NEXT_PUBLIC_INQUIRY_ENDPOINT),

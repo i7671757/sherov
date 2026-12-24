@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "{brand} — Wholesale Frozen Poultry Supply in Tashkent, Uzbekistan",
-    "description": "Wholesale in Tashkent: frozen chicken breast fillet and frozen chicken skin. Batches from Turkey and Belarus, 10–20 kg cartons, delivery within Tashkent. Price on request."
+    "title": "Wholesale Frozen Chicken Fillet, Skin & Mince in Tashkent — {brand}",
+    "description": "{fullName} is a wholesale supplier of frozen chicken breast fillet, chicken skin and minced chicken in Tashkent, Uzbekistan. Batches from Turkey and Belarus, 10–20 kg cartons, delivery within Tashkent. Price on request."
   },
   "a11y": {
     "skipToContent": "Skip to content",
@@ -41,7 +41,7 @@
   },
   "hero": {
     "title": "Wholesale Frozen Poultry Supply in Uzbekistan",
-    "subtitle": "Reliable wholesale supply of frozen chicken breast fillet and chicken skin for food manufacturers, distributors, and HoReCa businesses."
+    "subtitle": "Reliable wholesale supply of frozen chicken breast fillet, chicken skin and minced chicken for food manufacturers, distributors, and HoReCa businesses."
   },
   "quick": {
     "title": "Quick price request",
@@ -53,19 +53,25 @@
   },
   "products": {
     "title": "Products",
-    "lead": "Two items in stock. The origin of every batch is known before you order.",
+    "lead": "Three items. The origin of every batch is known before you order.",
     "items": {
       "chicken-breast-fillet": {
         "name": "Frozen Chicken Breast Fillet",
         "short": "Chicken Breast Fillet",
         "description": "Frozen chicken breast fillet in carton boxes for manufacturers, distributors and HoReCa suppliers.",
-        "imageAlt": "Raw chicken breast fillets on a dark plate"
+        "imageAlt": "Frozen chicken breast fillets"
       },
       "chicken-skin": {
         "name": "Frozen Chicken Skin",
         "short": "Chicken Skin",
         "description": "Frozen chicken skin in carton boxes, a raw material for sausage and meat-processing plants.",
         "imageAlt": "Frozen chicken skin"
+      },
+      "chicken-mince": {
+        "name": "Frozen minced chicken",
+        "short": "Minced chicken",
+        "description": "Frozen Gedik minced chicken in blocks, a raw material for sausage, meat-processing and semi-finished food plants.",
+        "imageAlt": "Frozen block of minced chicken"
       }
     },
     "labels": {
@@ -80,6 +86,7 @@
       "cartons": "Carton boxes, {min}–{max} kg",
       "deliveryTashkent": "Within Tashkent",
       "priceOnRequest": "On request",
+      "stockOnRequest": "Quantity on request",
       "pricePerKg": "{amount} {currency} per kg"
     },
     "illustrative": "Illustrative photo",
@@ -133,7 +140,7 @@
   },
   "industries": {
     "title": "Industries We Serve",
-    "lead": "Breast fillet and skin are raw materials for different jobs. Typical uses by industry are listed below.",
+    "lead": "Breast fillet, skin and mince are raw materials for different jobs. Typical uses by industry are listed below.",
     "note": "Uses are given for orientation. Suitability for your recipe and requirements is yours to decide, from the batch documents and a sample.",
     "items": {
       "sausage": {
@@ -228,7 +235,7 @@
       "optional": "optional",
       "product": "Product of interest",
       "productPlaceholder": "Select a product",
-      "both": "Both products",
+      "both": "Several products",
       "quantity": "Requested quantity, kg",
       "quantityHint": "Available: {qty} kg",
       "message": "Message",

@@ -43,7 +43,9 @@ export async function generateMetadata({
 
   const t = await getMessages(locale);
   const title = fmt(t.meta.title, { brand: siteConfig.name });
-  const description = t.meta.description;
+  const description = fmt(t.meta.description, {
+    fullName: siteConfig.fullName,
+  });
 
   return {
     metadataBase: new URL(siteConfig.url),
@@ -74,7 +76,7 @@ export async function generateMetadata({
           url: "/images/og-sherov.jpg",
           width: 1200,
           height: 630,
-          alt: siteConfig.name,
+          alt: siteConfig.fullName,
         },
       ],
     },

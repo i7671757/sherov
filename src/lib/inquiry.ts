@@ -18,10 +18,13 @@ export function whatsappUrl(text?: string): string | null {
 }
 
 export function telegramUrl(text?: string): string | null {
-  const username = siteConfig.contact.telegram?.replace(/^@/, "");
-  if (!username) return null;
+  const value = siteConfig.contact.telegram?.replace(/^@/, "");
+  if (!value) return null;
   const query = text ? `?text=${encodeURIComponent(text)}` : "";
-  return `https://t.me/${username}${query}`;
+  // A phone number opens the chat with that account: t.me/+998901234567
+  const isPhone = /^\+?[\d\s()-]+$/.test(value);
+  const target = isPhone ? `+${value.replace(/\D/g, "")}` : value;
+  return `https://t.me/${target}${query}`;
 }
 
 export function phoneUrl(): string | null {

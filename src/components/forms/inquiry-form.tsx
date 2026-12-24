@@ -36,7 +36,7 @@ type Props = {
   labels: Messages["contact"]["form"];
   messageLabels: Messages["inquiryMessage"];
   productNames: Record<ProductId, string>;
-  stockKg: Record<ProductId, number>;
+  stockKg: Record<ProductId, number | null>;
   unit: string;
 };
 
@@ -204,11 +204,13 @@ export function InquiryForm({
     );
   }
 
-  const stockHint =
+  const selectedStock =
     selectedProduct && selectedProduct !== "both"
-      ? fmt(labels.quantityHint, {
-          qty: formatNumber(stockKg[selectedProduct], locale),
-        })
+      ? stockKg[selectedProduct]
+      : null;
+  const stockHint =
+    selectedStock != null
+      ? fmt(labels.quantityHint, { qty: formatNumber(selectedStock, locale) })
       : undefined;
 
   return (

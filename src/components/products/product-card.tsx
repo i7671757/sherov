@@ -30,20 +30,32 @@ function confirmedSpecs(specs: ProductSpecs, locale: Locale, t: Messages) {
 export function ProductCard({ product, locale, t, reversed }: Props) {
   const item = t.products.items[product.id];
   const titleId = `${product.id}-title`;
-  const packaging = fmt(t.products.values.cartons, product.packagingKg);
   const origins = product.batches.map((batch) => t.countries[batch.origin]);
 
   const facts = [
     {
       label: t.products.labels.available,
-      value: `${formatNumber(product.stockKg, locale)} ${t.units.kg}`,
-      strong: true,
+      value:
+        product.stockKg != null
+          ? `${formatNumber(product.stockKg, locale)} ${t.units.kg}`
+          : t.products.values.stockOnRequest,
+      strong: product.stockKg != null,
     },
     {
       label: t.products.labels.origin,
-      value: `${origins.join(" / ")} — ${t.products.values.separateBatches}`,
+      value:
+        origins.length > 1
+          ? `${origins.join(" / ")} — ${t.products.values.separateBatches}`
+          : origins.join(" / "),
     },
-    { label: t.products.labels.packaging, value: packaging },
+    ...(product.packagingKg
+      ? [
+          {
+            label: t.products.labels.packaging,
+            value: fmt(t.products.values.cartons, product.packagingKg),
+          },
+        ]
+      : []),
     {
       label: t.products.labels.delivery,
       value: t.products.values.deliveryTashkent,
@@ -95,6 +107,16 @@ export function ProductCard({ product, locale, t, reversed }: Props) {
               sizes="(min-width: 1024px) 50vw, 100vw"
               className="aspect-4/3 w-full object-cover"
             />
+            {product.image.detail && (
+              <Image
+                src={product.image.detail.src}
+                alt=""
+                width={product.image.detail.width}
+                height={product.image.detail.height}
+                sizes="(min-width: 1024px) 14vw, 30vw"
+                className="absolute right-3 bottom-3 aspect-square w-[30%] rounded-md object-cover shadow-lg ring-2 ring-white"
+              />
+            )}
             {product.image.illustrative && (
               <figcaption className="absolute bottom-3 left-3 rounded-sm bg-navy-950/85 px-2.5 py-1 text-sm text-on-navy">
                 {t.products.illustrative}
@@ -109,8 +131,9 @@ export function ProductCard({ product, locale, t, reversed }: Props) {
                 {item.short}
               </p>
               <p className="mt-3 text-lg text-ice">
-                {origins.join(" / ")} · {product.packagingKg.min}–
-                {product.packagingKg.max} {t.units.kg}
+                {origins.join(" / ")}
+                {product.packagingKg &&
+                  ` · ${product.packagingKg.min}–${product.packagingKg.max} ${t.units.kg}`}
               </p>
             </div>
             <p className="flex flex-wrap justify-between gap-x-6 gap-y-1 border-t border-line-navy pt-4 text-[0.9375rem] text-on-navy-muted">

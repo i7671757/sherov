@@ -60,21 +60,21 @@ Copy `.env.example` to `.env.local` to set the contact values without editing co
 
 The form picks a channel from the configuration, in this order:
 
-1. `NEXT_PUBLIC_INQUIRY_ENDPOINT`, if set: the inquiry is sent there as a JSON POST.
+1. `NEXT_PUBLIC_INQUIRY_ENDPOINT`, if set: the inquiry is sent there as a JSON POST. The site has its own receiver at `/api/inquiry` (`src/app/api/inquiry/route.ts`) that forwards the inquiry to a Telegram chat through a bot; it needs `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
 2. WhatsApp, if a number is set: opens `wa.me` with the inquiry text.
-3. Telegram, if a username is set: opens `t.me` with the inquiry text.
+3. Telegram, if a username or phone number is set: opens `t.me` with the inquiry text.
 4. Nothing set: the form shows a notice and the send button is disabled.
 
 Spam protection is a hidden honeypot field. The place to verify a captcha token is marked in `src/components/forms/inquiry-form.tsx`.
 
 ## Photographs
 
-Both photographs are free stock images from Unsplash, used as stand-ins:
+- `public/images/hero-warehouse.jpg` — warehouse racking, a free stock image from Unsplash (photo by Arum Visuals), used as a stand-in.
+- `public/images/chicken-breast-fillet-frozen.jpg` and `chicken-breast-fillet-detail.jpg` — frozen breast fillets, supplied by the owner on 2026-12-24. The main picture is the original rotated 90° and cropped to 4:3.
+- `public/images/chicken-skin.jpg` and `chicken-skin-detail.jpg` — frozen chicken skin block, supplied by the owner on 2026-12-24.
+- `public/images/chicken-mince.jpg` and `chicken-mince-detail.jpg` — frozen block of Gedik minced chicken, supplied by the owner on 2026-12-24.
 
-- `public/images/hero-warehouse.jpg` — warehouse racking, photo by Arum Visuals.
-- `public/images/chicken-breast-fillet.jpg` — raw chicken breast fillets, photo by Philippe Zuber, cropped. It is captioned "Illustrative photo" on the site.
-
-Neither shows the actual product or premises. Replace them with real photographs, then set `illustrative: false` for the fillet in `src/config/products.ts`. The chicken skin card shows a text panel because no honest stock photograph of that product was found; add `image` for it the same way.
+Each product has a main picture and an optional close-up (`detail` in `src/config/products.ts`), shown as an inset. All three products are captioned "Illustrative photo" until the pictures are confirmed as photos of the actual batch; then set `illustrative: false`.
 
 ## Project structure
 

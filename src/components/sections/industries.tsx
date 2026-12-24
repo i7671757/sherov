@@ -8,10 +8,10 @@ type IndustryKey = keyof Messages["industries"]["items"];
 
 /** Which product is relevant to which industry. Edit here if the range changes. */
 const industries: { key: IndustryKey; products: ProductId[] }[] = [
-  { key: "sausage", products: ["chicken-breast-fillet", "chicken-skin"] },
-  { key: "processing", products: ["chicken-breast-fillet", "chicken-skin"] },
-  { key: "semiFinished", products: ["chicken-breast-fillet", "chicken-skin"] },
-  { key: "distribution", products: ["chicken-breast-fillet", "chicken-skin"] },
+  { key: "sausage", products: ["chicken-breast-fillet", "chicken-skin", "chicken-mince"] },
+  { key: "processing", products: ["chicken-breast-fillet", "chicken-skin", "chicken-mince"] },
+  { key: "semiFinished", products: ["chicken-breast-fillet", "chicken-skin", "chicken-mince"] },
+  { key: "distribution", products: ["chicken-breast-fillet", "chicken-skin", "chicken-mince"] },
   { key: "horeca", products: ["chicken-breast-fillet"] },
 ];
 

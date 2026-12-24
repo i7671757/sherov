@@ -5,7 +5,7 @@ export type LocalizedText = string | Record<Locale, string>;
 
 export type CountryCode = "TR" | "BY";
 
-export type ProductId = "chicken-breast-fillet" | "chicken-skin";
+export type ProductId = "chicken-breast-fillet" | "chicken-skin" | "chicken-mince";
 
 /**
  * Technical characteristics. Every key is optional on purpose:
@@ -37,12 +37,16 @@ export type ProductImage = {
   height: number;
   /** True while the picture is a stock photo, not a photo of the actual batch. */
   illustrative: boolean;
+  /** Optional close-up, shown as a small inset over the main picture. */
+  detail?: { src: string; width: number; height: number };
 };
 
 export type Product = {
   id: ProductId;
-  stockKg: number;
-  packagingKg: { min: number; max: number };
+  /** Stock on hand in kg. `null` shows "on request". */
+  stockKg: number | null;
+  /** Carton weight range. `null` hides the packaging row until confirmed. */
+  packagingKg: { min: number; max: number } | null;
   /** Wholesale price per kg. `null` shows "on request". */
   pricePerKg: { amount: number; currency: string } | null;
   image: ProductImage | null;

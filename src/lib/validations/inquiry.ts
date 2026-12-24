@@ -7,6 +7,7 @@ import { z } from "zod";
 export const inquiryProducts = [
   "chicken-breast-fillet",
   "chicken-skin",
+  "chicken-mince",
   "both",
 ] as const;
 

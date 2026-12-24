@@ -22,7 +22,7 @@ export function Contact({ locale, t }: { locale: Locale; t: Messages }) {
   ) as Record<ProductId, string>;
   const stockKg = Object.fromEntries(
     products.map((product) => [product.id, product.stockKg]),
-  ) as Record<ProductId, number>;
+  ) as Record<ProductId, number | null>;
 
   return (
     <section
