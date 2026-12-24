@@ -2,7 +2,8 @@ export const locales = ["ru", "uz", "en"] as const;
 
 export type Locale = (typeof locales)[number];
 
-export const defaultLocale: Locale = "ru";
+/** The language a first-time visitor gets. */
+export const defaultLocale: Locale = "uz";
 
 /** Cookie that remembers the visitor's explicit language choice. */
 export const localeCookie = "NEXT_LOCALE";

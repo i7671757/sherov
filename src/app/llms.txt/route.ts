@@ -1,4 +1,4 @@
-import { products } from "@/config/products";
+import { products, showStock } from "@/config/products";
 import { siteConfig } from "@/config/site";
 import { locales } from "@/i18n/config";
 import { getMessages } from "@/i18n/get-messages";
@@ -29,7 +29,7 @@ export async function GET() {
       "",
       item.description,
       "",
-      product.stockKg != null
+      showStock && product.stockKg != null
         ? `- In stock: ${product.stockKg.toLocaleString("en-US")} kg`
         : "- Quantity: on request",
       `- Country of origin: ${origins}${separate}`,

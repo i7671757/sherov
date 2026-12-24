@@ -8,6 +8,12 @@ import type { Product, SpecKey } from "@/types";
  * Example: `storageTemperature: "-18 °C"` or, per language,
  * `grade: { ru: "…", uz: "…", en: "…" }`.
  */
+/**
+ * Whether stock quantities are shown to visitors (product cards, the inquiry
+ * form hint, structured data, llms.txt). The numbers below stay as a record.
+ */
+export const showStock = false;
+
 export const products: Product[] = [
   {
     id: "chicken-breast-fillet",
@@ -40,6 +46,7 @@ export const products: Product[] = [
     batches: [
       { origin: "TR", stockKg: null, specs: {} },
       { origin: "BY", stockKg: null, specs: {} },
+      { origin: "IR", stockKg: null, specs: {} },
     ],
   },
   {
@@ -72,6 +79,7 @@ export const products: Product[] = [
     batches: [
       { origin: "TR", stockKg: null, specs: {} },
       { origin: "BY", stockKg: null, specs: {} },
+      { origin: "IR", stockKg: null, specs: {} },
     ],
   },
   {

@@ -2,7 +2,7 @@ import Image from "next/image";
 import { cn } from "cn";
 
 import { buttonVariants } from "@/components/ui/button";
-import { specOrder } from "@/config/products";
+import { showStock, specOrder } from "@/config/products";
 import { siteConfig } from "@/config/site";
 import type { Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/get-messages";
@@ -33,14 +33,18 @@ export function ProductCard({ product, locale, t, reversed }: Props) {
   const origins = product.batches.map((batch) => t.countries[batch.origin]);
 
   const facts = [
-    {
-      label: t.products.labels.available,
-      value:
-        product.stockKg != null
-          ? `${formatNumber(product.stockKg, locale)} ${t.units.kg}`
-          : t.products.values.stockOnRequest,
-      strong: product.stockKg != null,
-    },
+    ...(showStock
+      ? [
+          {
+            label: t.products.labels.available,
+            value:
+              product.stockKg != null
+                ? `${formatNumber(product.stockKg, locale)} ${t.units.kg}`
+                : t.products.values.stockOnRequest,
+            strong: product.stockKg != null,
+          },
+        ]
+      : []),
     {
       label: t.products.labels.origin,
       value:
@@ -75,7 +79,7 @@ export function ProductCard({ product, locale, t, reversed }: Props) {
   const batches = product.batches.map((batch) => ({
     origin: batch.origin,
     rows: [
-      ...(batch.stockKg
+      ...(showStock && batch.stockKg
         ? [
             {
               key: "quantity",
@@ -165,7 +169,7 @@ export function ProductCard({ product, locale, t, reversed }: Props) {
               <dd
                 className={cn(
                   "font-medium",
-                  fact.strong && "figure text-2xl text-navy-900",
+                  "strong" in fact && fact.strong && "figure text-2xl text-navy-900",
                 )}
               >
                 {fact.value}

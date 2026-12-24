@@ -30,10 +30,11 @@ Buyers compare suppliers by availability, origin, packaging, documents and deliv
 
 ## Capabilities and Constraints
 
-- Frozen chicken breast fillet: 3,000 kg available. Origin Turkey and Belarus, separate batches. Carton boxes, 10–20 kg. Delivery within Tashkent. Price on request.
+- Stock quantities are not shown on the site since 2026-12-24 (owner's decision; `showStock` in `src/config/products.ts`).
+- Frozen chicken breast fillet: 3,000 kg available. Origin Turkey, Belarus and Iran, separate batches. Carton boxes, 10–20 kg. Delivery within Tashkent. Price on request.
 - Frozen chicken skin: 11,200 kg available. Same origins, packaging, delivery and pricing terms.
 - Frozen minced chicken, manufacturer Gedik (Turkey), in blocks. Added 2026-12-24; quantity and carton weight not yet confirmed, shown as "on request".
-- Three languages: Russian (default), Uzbek (Latin), English.
+- Three languages: Uzbek Latin (default since 2026-12-24, regardless of browser language), Russian, English.
 - Never invent specifications, certifications, manufacturers, production or expiry dates, fat or glazing percentages, storage temperatures, years of experience, client counts, or company history.
 - Unknown product characteristics are configurable and shown only once confirmed.
 - No nationwide delivery promise unless configured.

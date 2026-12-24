@@ -3,7 +3,7 @@ import { cn } from "cn";
 
 import { InquiryForm } from "@/components/forms/inquiry-form";
 import { buttonVariants } from "@/components/ui/button";
-import { products } from "@/config/products";
+import { products, showStock } from "@/config/products";
 import { siteConfig } from "@/config/site";
 import type { Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/get-messages";
@@ -21,7 +21,7 @@ export function Contact({ locale, t }: { locale: Locale; t: Messages }) {
     products.map((product) => [product.id, t.products.items[product.id].short]),
   ) as Record<ProductId, string>;
   const stockKg = Object.fromEntries(
-    products.map((product) => [product.id, product.stockKg]),
+    products.map((product) => [product.id, showStock ? product.stockKg : null]),
   ) as Record<ProductId, number | null>;
 
   return (

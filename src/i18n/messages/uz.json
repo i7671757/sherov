@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Tovuq filesi, terisi va farshi ulgurji, Toshkent — {brand}",
-    "description": "{fullName} — Toshkentda muzlatilgan tovuq toʻshi filesi, tovuq terisi va tovuq farshini ulgurji yetkazib beruvchi. Turkiya va Belarusdan partiyalar, 10–20 kg qutilar, Toshkent boʻylab yetkazib berish. Narx soʻrov boʻyicha."
+    "description": "{fullName} — Toshkentda muzlatilgan tovuq toʻshi filesi, tovuq terisi va tovuq farshini ulgurji yetkazib beruvchi. Turkiya, Belarus va Erondan partiyalar, 10–20 kg qutilar, Toshkent boʻylab yetkazib berish. Narx soʻrov boʻyicha."
   },
   "a11y": {
     "skipToContent": "Asosiy mazmunga oʻtish",
@@ -34,7 +34,8 @@
   },
   "countries": {
     "TR": "Turkiya",
-    "BY": "Belarus"
+    "BY": "Belarus",
+    "IR": "Eron"
   },
   "units": {
     "kg": "kg"
@@ -118,7 +119,7 @@
       },
       {
         "title": "Kelib chiqishi boʻyicha alohida partiyalar",
-        "text": "Turkiya va Belarus mahsulotlari alohida partiyalarda. Kelib chiqishini buyurtmadan oldin bilasiz."
+        "text": "Turkiya, Belarus va Eron mahsulotlari alohida partiyalarda. Kelib chiqishini buyurtmadan oldin bilasiz."
       },
       {
         "title": "Toshkent boʻylab yetkazib berish",
@@ -271,7 +272,7 @@
     }
   },
   "inquiryMessage": {
-    "greeting": "Assalomu alaykum! {brand} saytidan ulgurji narx boʻyicha soʻrov.",
+    "greeting": "Assalomu alaykum! şerov.uz saytidan ulgurji narx boʻyicha soʻrov.",
     "product": "Mahsulot",
     "quantity": "Hajm",
     "company": "Kompaniya",

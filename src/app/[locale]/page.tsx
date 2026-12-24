@@ -7,7 +7,7 @@ import { Documents } from "@/components/sections/documents";
 import { Hero } from "@/components/sections/hero";
 import { Industries } from "@/components/sections/industries";
 import { Products } from "@/components/sections/products";
-import { products } from "@/config/products";
+import { products, showStock } from "@/config/products";
 import { siteConfig } from "@/config/site";
 import { isLocale, locales, localeTags, type Locale } from "@/i18n/config";
 import { getMessages, type Messages } from "@/i18n/get-messages";
@@ -54,7 +54,7 @@ function structuredData(locale: Locale, t: Messages) {
           name: t.countries[batch.origin],
         })),
         additionalProperty: [
-          ...(product.stockKg != null
+          ...(showStock && product.stockKg != null
             ? [
                 {
                   "@type": "PropertyValue",

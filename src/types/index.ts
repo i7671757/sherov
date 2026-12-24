@@ -3,7 +3,7 @@ import type { Locale } from "@/i18n/config";
 /** A value shown as-is, or a different string per language. */
 export type LocalizedText = string | Record<Locale, string>;
 
-export type CountryCode = "TR" | "BY";
+export type CountryCode = "TR" | "BY" | "IR";
 
 export type ProductId = "chicken-breast-fillet" | "chicken-skin" | "chicken-mince";
 

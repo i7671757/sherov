@@ -1,6 +1,6 @@
 # Sherov — wholesale frozen poultry website
 
-A B2B lead-generation landing site for a frozen poultry wholesale supplier in Tashkent. Three languages (Russian by default, Uzbek Latin, English), two products, and an inquiry form that opens WhatsApp or Telegram with the request prefilled.
+A B2B lead-generation landing site for a frozen poultry wholesale supplier in Tashkent. Three languages (Uzbek Latin by default, Russian, English), three products, and an inquiry form that opens WhatsApp or Telegram with the request prefilled.
 
 The business name is "Sherov". Change it in `src/config/site.ts` and it changes everywhere.
 

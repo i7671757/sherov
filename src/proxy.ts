@@ -10,18 +10,12 @@ import {
 
 /**
  * Sends requests without a language prefix to /ru, /uz or /en.
- * Order: the visitor's saved choice, then the browser language, then Russian.
+ * Order: the visitor's saved choice, then Uzbek. The browser language is not
+ * consulted on purpose: the owner wants first-time visitors to see Uzbek.
  */
 function pickLocale(request: NextRequest): Locale {
   const saved = request.cookies.get(localeCookie)?.value;
-  if (isLocale(saved)) return saved;
-
-  const header = request.headers.get("accept-language") ?? "";
-  for (const part of header.split(",")) {
-    const language = part.split(";")[0].trim().toLowerCase().split("-")[0];
-    if (isLocale(language)) return language;
-  }
-  return defaultLocale;
+  return isLocale(saved) ? saved : defaultLocale;
 }
 
 export function proxy(request: NextRequest) {

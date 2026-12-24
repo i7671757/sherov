@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Wholesale Frozen Chicken Fillet, Skin & Mince in Tashkent — {brand}",
-    "description": "{fullName} is a wholesale supplier of frozen chicken breast fillet, chicken skin and minced chicken in Tashkent, Uzbekistan. Batches from Turkey and Belarus, 10–20 kg cartons, delivery within Tashkent. Price on request."
+    "description": "{fullName} is a wholesale supplier of frozen chicken breast fillet, chicken skin and minced chicken in Tashkent, Uzbekistan. Batches from Turkey, Belarus and Iran, 10–20 kg cartons, delivery within Tashkent. Price on request."
   },
   "a11y": {
     "skipToContent": "Skip to content",
@@ -34,7 +34,8 @@
   },
   "countries": {
     "TR": "Turkey",
-    "BY": "Belarus"
+    "BY": "Belarus",
+    "IR": "Iran"
   },
   "units": {
     "kg": "kg"
@@ -118,7 +119,7 @@
       },
       {
         "title": "Separate origin batches",
-        "text": "Turkey and Belarus are kept as separate batches. You know the origin before you order."
+        "text": "Turkey, Belarus and Iran are kept as separate batches. You know the origin before you order."
       },
       {
         "title": "Delivery within Tashkent",
@@ -271,7 +272,7 @@
     }
   },
   "inquiryMessage": {
-    "greeting": "Hello! Wholesale price inquiry from the {brand} website.",
+    "greeting": "Hello! Wholesale price inquiry from the şerov.uz website.",
     "product": "Product",
     "quantity": "Quantity",
     "company": "Company",
