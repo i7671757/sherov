@@ -24,8 +24,8 @@ export const products: Product[] = [
       src: "/images/chicken-breast-fillet-frozen.jpg",
       width: 1024,
       height: 768,
-      // Not a photo of our own batch. Set to false once a real batch photo replaces it.
-      illustrative: true,
+      // Owner confirmed on 2026-12-24 that the caption is not needed.
+      illustrative: false,
       detail: {
         src: "/images/chicken-breast-fillet-detail.jpg",
         width: 640,
@@ -58,8 +58,8 @@ export const products: Product[] = [
       src: "/images/chicken-skin.jpg",
       width: 920,
       height: 690,
-      // Not a photo of our own batch. Set to false once a real batch photo replaces it.
-      illustrative: true,
+      // Owner confirmed on 2026-12-24 that the caption is not needed.
+      illustrative: false,
       detail: {
         src: "/images/chicken-skin-detail.jpg",
         width: 640,
@@ -92,8 +92,8 @@ export const products: Product[] = [
       src: "/images/chicken-mince.jpg",
       width: 900,
       height: 675,
-      // Not a photo of our own batch. Set to false once a real batch photo replaces it.
-      illustrative: true,
+      // Owner confirmed on 2026-12-24 that the caption is not needed.
+      illustrative: false,
       detail: {
         src: "/images/chicken-mince-detail.jpg",
         width: 640,

@@ -74,7 +74,7 @@ Spam protection is a hidden honeypot field. The place to verify a captcha token 
 - `public/images/chicken-skin.jpg` and `chicken-skin-detail.jpg` — frozen chicken skin block, supplied by the owner on 2026-12-24.
 - `public/images/chicken-mince.jpg` and `chicken-mince-detail.jpg` — frozen block of Gedik minced chicken, supplied by the owner on 2026-12-24.
 
-Each product has a main picture and an optional close-up (`detail` in `src/config/products.ts`), shown as an inset. All three products are captioned "Illustrative photo" until the pictures are confirmed as photos of the actual batch; then set `illustrative: false`.
+Each product has a main picture and an optional close-up (`detail` in `src/config/products.ts`), shown as an inset. The "Illustrative photo" caption is off for all three products (`illustrative: false`, owner's decision on 2026-12-24); set it to `true` to bring the caption back for a stand-in picture.
 
 ## Project structure
 
