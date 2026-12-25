@@ -55,6 +55,12 @@ export const siteConfig = {
     endpoint: env(process.env.NEXT_PUBLIC_INQUIRY_ENDPOINT),
   },
 
+  /** Codes that prove site ownership to search engines (the "HTML tag" method). */
+  verification: {
+    google: env(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION),
+    yandex: env(process.env.NEXT_PUBLIC_YANDEX_VERIFICATION),
+  },
+
   delivery: {
     /** Set to true only if delivery outside Tashkent is really offered. */
     nationwide: false,

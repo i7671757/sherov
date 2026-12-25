@@ -52,6 +52,15 @@ export async function generateMetadata({
     title,
     description,
     applicationName: siteConfig.name,
+    // Ownership codes for Google Search Console and Yandex Webmaster.
+    verification: {
+      ...(siteConfig.verification.google && {
+        google: siteConfig.verification.google,
+      }),
+      ...(siteConfig.verification.yandex && {
+        yandex: siteConfig.verification.yandex,
+      }),
+    },
     alternates: {
       canonical: `/${locale}`,
       languages: {
