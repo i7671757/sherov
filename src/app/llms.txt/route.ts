@@ -3,6 +3,7 @@ import { siteConfig } from "@/config/site";
 import { locales } from "@/i18n/config";
 import { getMessages } from "@/i18n/get-messages";
 import { fmt } from "@/lib/format";
+import { mapUrl, productPath } from "@/lib/routes";
 
 export const dynamic = "force-static";
 
@@ -13,7 +14,7 @@ export const dynamic = "force-static";
  */
 export async function GET() {
   const t = await getMessages("en");
-  const { contact, location } = siteConfig;
+  const { contact, location, hours } = siteConfig;
 
   const productLines = products.map((product) => {
     const item = t.products.items[product.id];
@@ -40,6 +41,8 @@ export async function GET() {
         : []),
       `- Delivery: within ${location.city}`,
       `- Wholesale price: ${price}`,
+      `- Typical uses: ${item.uses.join(" ")}`,
+      `- Page: ${siteConfig.url}${productPath("en", product.id)}`,
     ].join("\n");
   });
 
@@ -69,12 +72,21 @@ export async function GET() {
     "## Contact",
     "",
     contactLines.join("\n"),
-    `- Location: ${location.city}, Uzbekistan`,
+    `- Address: ${t.contact.location}`,
+    `- Map: ${mapUrl()} (coordinates ${location.geo.latitude}, ${location.geo.longitude})`,
+    `- Working hours: ${fmt(t.contact.hours, hours)}`,
+    `- Delivery area: ${location.city}`,
     "",
     "## Pages",
     "",
     ...locales.map(
       (locale) => `- [${t.languages[locale]}](${siteConfig.url}/${locale})`,
+    ),
+    ...products.flatMap((product) =>
+      locales.map(
+        (locale) =>
+          `- [${t.products.items[product.id].name} (${t.languages[locale]})](${siteConfig.url}${productPath(locale, product.id)})`,
+      ),
     ),
     "",
   ].join("\n");

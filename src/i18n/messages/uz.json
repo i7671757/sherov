@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Tovuq filesi, terisi va farshi ulgurji, Toshkent — {brand}",
-    "description": "{fullName} — Toshkentda muzlatilgan tovuq toʻshi filesi, tovuq terisi va tovuq farshini ulgurji yetkazib beruvchi. Turkiya, Belarus va Erondan partiyalar, 10–20 kg qutilar, Toshkent boʻylab yetkazib berish. Narx soʻrov boʻyicha."
+    "title": "Tovuq filesi, terisi va qiymasi ulgurji, Toshkent — {brand}",
+    "description": "{fullName} — Toshkentda muzlatilgan tovuq toʻshi filesi, tovuq terisi va tovuq qiymasini ulgurji yetkazib beruvchi. Turkiya, Belarus va Erondan partiyalar, 10–20 kg qutilar, Toshkent boʻylab yetkazib berish. Narx soʻrov boʻyicha."
   },
   "a11y": {
     "skipToContent": "Asosiy mazmunga oʻtish",
@@ -12,7 +12,8 @@
     "menuTitle": "Menyu",
     "language": "Sayt tili",
     "homeLink": "{brand} — bosh sahifa",
-    "applies": "mos keladi"
+    "applies": "mos keladi",
+    "breadcrumbs": "Sahifa yoʻli"
   },
   "languages": {
     "ru": "Русский",
@@ -42,7 +43,7 @@
   },
   "hero": {
     "title": "Muzlatilgan tovuq mahsulotlarini ulgurji yetkazib berish",
-    "subtitle": "Oziq-ovqat ishlab chiqaruvchilar, distribyutorlar va HoReCa korxonalari uchun muzlatilgan tovuq toʻshi filesi, tovuq terisi va tovuq farshini ishonchli ulgurji yetkazib berish."
+    "subtitle": "Oziq-ovqat ishlab chiqaruvchilar, distribyutorlar va HoReCa korxonalari uchun muzlatilgan tovuq toʻshi filesi, tovuq terisi va tovuq qiymasini ishonchli ulgurji yetkazib berish."
   },
   "quick": {
     "title": "Narxni tez soʻrash",
@@ -60,19 +61,37 @@
         "name": "Muzlatilgan tovuq toʻshi filesi",
         "short": "Tovuq toʻshi filesi",
         "description": "Ishlab chiqaruvchilar, distribyutorlar va HoReCa taʼminotchilari uchun karton qutilardagi muzlatilgan tovuq toʻshi filesi.",
-        "imageAlt": "Muzlatilgan tovuq toʻshi filesi"
+        "imageAlt": "Muzlatilgan tovuq toʻshi filesi",
+        "metaTitle": "Tovuq toʻshi filesi ulgurji, Toshkent — {brand}",
+        "uses": [
+          "Kolbasa ishlab chiqarish: qaynatilgan kolbasa va sosiskalar retsepturasida xomashyo.",
+          "Yarim tayyor mahsulotlar: naggets, kotlet va panirovkali mahsulotlar.",
+          "HoReCa: restoran, kafe, oshxona va keytering taʼminotchilari uchun.",
+          "Distribyutsiya: 10–20 kg li qutilar qayta sotish va buyurtmalarni jamlash uchun qulay."
+        ]
       },
       "chicken-skin": {
         "name": "Muzlatilgan tovuq terisi",
         "short": "Tovuq terisi",
         "description": "Karton qutilardagi muzlatilgan tovuq terisi — kolbasa va goʻshtni qayta ishlash korxonalari uchun xomashyo.",
-        "imageAlt": "Muzlatilgan tovuq terisi"
+        "imageAlt": "Muzlatilgan tovuq terisi",
+        "metaTitle": "Tovuq terisi ulgurji, Toshkent — {brand}",
+        "uses": [
+          "Kolbasa ishlab chiqarish: qaynatilgan kolbasa va sosiskalar retsepturasida xomashyo.",
+          "Yarim tayyor mahsulotlar va goʻshtni qayta ishlash: qiyma aralashmalari tarkibiy qismi.",
+          "Distribyutsiya: 10–20 kg li qutilar qayta sotish va buyurtmalarni jamlash uchun qulay."
+        ]
       },
       "chicken-mince": {
-        "name": "Muzlatilgan tovuq farshi",
-        "short": "Tovuq farshi",
-        "description": "Bloklardagi muzlatilgan Gedik tovuq farshi — kolbasa, goʻshtni qayta ishlash va yarim tayyor mahsulotlar ishlab chiqarish uchun xomashyo.",
-        "imageAlt": "Muzlatilgan tovuq farshi bloki"
+        "name": "Muzlatilgan tovuq qiymasi",
+        "short": "Tovuq qiymasi",
+        "description": "Bloklardagi muzlatilgan Gedik tovuq qiymasi — kolbasa, goʻshtni qayta ishlash va yarim tayyor mahsulotlar ishlab chiqarish uchun xomashyo.",
+        "imageAlt": "Muzlatilgan tovuq qiymasi bloki",
+        "metaTitle": "Tovuq qiymasi ulgurji, Toshkent — {brand}",
+        "uses": [
+          "Kolbasa va goʻshtni qayta ishlash korxonalari: keyingi qayta ishlash uchun xomashyo.",
+          "Yarim tayyor mahsulotlar: maydalangan mahsulotlar uchun xomashyo."
+        ]
       }
     },
     "labels": {
@@ -107,7 +126,11 @@
       "freezingMethod": "Muzlatish usuli",
       "pieceWeight": "Boʻlak vazni",
       "quantity": "Partiya hajmi"
-    }
+    },
+    "more": "Mahsulot haqida batafsil",
+    "usesTitle": "Qoʻllanilishi",
+    "otherTitle": "Boshqa mahsulotlar",
+    "metaDescription": "{description} Kelib chiqishi: {origins}. Toshkentda ulgurji, narx soʻrov boʻyicha — {fullName}."
   },
   "about": {
     "title": "Nega biz bilan ishlashadi",
@@ -141,7 +164,7 @@
   },
   "industries": {
     "title": "Kimlarga yetkazib beramiz",
-    "lead": "Toʻsh filesi, teri va farsh turli maqsadlar uchun xomashyo. Quyida sohalar boʻyicha odatiy qoʻllanilishi keltirilgan.",
+    "lead": "Toʻsh filesi, teri va qiyma turli maqsadlar uchun xomashyo. Quyida sohalar boʻyicha odatiy qoʻllanilishi keltirilgan.",
     "note": "Qoʻllanilishi yoʻnalish sifatida koʻrsatilgan. Retsepturangiz va talablaringizga mosligini partiya hujjatlari va namunasi asosida oʻzingiz belgilaysiz.",
     "items": {
       "sausage": {
@@ -226,7 +249,9 @@
     "telegram": "Telegram orqali yozish",
     "phone": "Telefon",
     "email": "Elektron pochta",
-    "location": "Toshkent, Oʻzbekiston",
+    "location": "Toshkent viloyati, Zangiota tumani, Eshonguzar, Oybek mahallasi, Oybek koʻchasi",
+    "hours": "Har kuni {opens}–{closes}",
+    "openMap": "Xaritada ochish",
     "form": {
       "name": "Ism",
       "company": "Kompaniya nomi",

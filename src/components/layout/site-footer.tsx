@@ -2,9 +2,11 @@ import Image from "next/image";
 
 import { products } from "@/config/products";
 import { siteConfig } from "@/config/site";
+import type { Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/get-messages";
 import { fmt } from "@/lib/format";
 import { phoneUrl, telegramUrl, whatsappUrl } from "@/lib/inquiry";
+import { homeSection, productPath } from "@/lib/routes";
 
 import { CurrentYear } from "./current-year";
 import { navLinks } from "./site-header";
@@ -12,7 +14,7 @@ import { navLinks } from "./site-header";
 const linkClass =
   "inline-flex min-h-11 items-center text-on-navy-muted md:min-h-9 transition-colors duration-150 hover:text-on-navy";
 
-export function SiteFooter({ t }: { t: Messages }) {
+export function SiteFooter({ locale, t }: { locale: Locale; t: Messages }) {
   const { contact, social } = siteConfig;
 
   const contactLinks = [
@@ -38,7 +40,7 @@ export function SiteFooter({ t }: { t: Messages }) {
       <div className="container-page grid gap-x-10 gap-y-12 py-16 md:grid-cols-2 lg:grid-cols-[minmax(0,1.6fr)_repeat(3,minmax(0,1fr))] lg:py-20">
         <div className="max-w-sm">
           <a
-            href="#top"
+            href={homeSection(locale, "top")}
             className="inline-block rounded-xl bg-white p-2"
           >
             <Image
@@ -56,7 +58,7 @@ export function SiteFooter({ t }: { t: Messages }) {
         <nav aria-label={t.a11y.footerNav}>
           <h2 className="text-lg font-semibold">{t.footer.navTitle}</h2>
           <ul className="mt-3">
-            {navLinks(t).map((link) => (
+            {navLinks(locale, t).map((link) => (
               <li key={link.href}>
                 <a href={link.href} className={linkClass}>
                   {link.label}
@@ -71,7 +73,7 @@ export function SiteFooter({ t }: { t: Messages }) {
           <ul className="mt-3">
             {products.map((product) => (
               <li key={product.id}>
-                <a href={`#${product.id}`} className={linkClass}>
+                <a href={productPath(locale, product.id)} className={linkClass}>
                   {t.products.items[product.id].short}
                 </a>
               </li>
@@ -82,8 +84,11 @@ export function SiteFooter({ t }: { t: Messages }) {
         <div>
           <h2 className="text-lg font-semibold">{t.footer.contactTitle}</h2>
           <ul className="mt-3">
+            <li className="py-2 text-on-navy-muted">
+              <address className="not-italic">{t.contact.location}</address>
+            </li>
             <li className="flex min-h-11 items-center text-on-navy-muted md:min-h-9">
-              {t.contact.location}
+              {fmt(t.contact.hours, siteConfig.hours)}
             </li>
             {contactLinks.map((link) => (
               <li key={link.href}>

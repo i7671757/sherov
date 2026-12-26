@@ -22,11 +22,25 @@ export const siteConfig = {
   url: env(process.env.NEXT_PUBLIC_SITE_URL) ?? "http://localhost:3000",
 
   location: {
+    /** The city deliveries are made in. */
     city: "Tashkent",
     countryCode: "UZ",
-    /** Street address. Shown and added to structured data only when filled in. */
-    streetAddress: null as string | null,
+    /**
+     * Where the warehouse is, for structured data. The wording shown to
+     * visitors is `contact.location` in the dictionaries. Same data as the
+     * Google, Yandex and 2GIS map listings: keep them in step.
+     */
+    address: {
+      street: "Oybek Street, Oybek mahalla",
+      locality: "Eshonguzar, Zangiota District",
+      region: "Tashkent Region",
+      postalCode: "111800",
+    },
+    geo: { latitude: 41.252747, longitude: 69.148364 },
   },
+
+  /** Working hours, every day of the week. */
+  hours: { opens: "09:00", closes: "20:00" },
 
   contact: {
     /** International format, e.g. "+998901234567". */

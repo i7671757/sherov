@@ -5,15 +5,10 @@ import { notFound } from "next/navigation";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { siteConfig } from "@/config/site";
-import {
-  defaultLocale,
-  isLocale,
-  locales,
-  localeTags,
-  openGraphLocales,
-} from "@/i18n/config";
+import { isLocale, locales, localeTags, openGraphLocales } from "@/i18n/config";
 import { getMessages } from "@/i18n/get-messages";
 import { fmt } from "@/lib/format";
+import { languageAlternates } from "@/lib/routes";
 
 import "../globals.css";
 
@@ -63,12 +58,7 @@ export async function generateMetadata({
     },
     alternates: {
       canonical: `/${locale}`,
-      languages: {
-        ...Object.fromEntries(
-          locales.map((item) => [localeTags[item], `/${item}`]),
-        ),
-        "x-default": `/${defaultLocale}`,
-      },
+      languages: languageAlternates(""),
     },
     openGraph: {
       type: "website",
@@ -131,7 +121,7 @@ export default async function LocaleLayout({
         <main id="main" tabIndex={-1} className="flex-1 outline-none">
           {children}
         </main>
-        <SiteFooter t={t} />
+        <SiteFooter locale={locale} t={t} />
       </body>
     </html>
   );

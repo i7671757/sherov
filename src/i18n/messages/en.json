@@ -12,7 +12,8 @@
     "menuTitle": "Menu",
     "language": "Site language",
     "homeLink": "{brand} — home",
-    "applies": "applies"
+    "applies": "applies",
+    "breadcrumbs": "Breadcrumbs"
   },
   "languages": {
     "ru": "Русский",
@@ -60,19 +61,37 @@
         "name": "Frozen Chicken Breast Fillet",
         "short": "Chicken Breast Fillet",
         "description": "Frozen chicken breast fillet in carton boxes for manufacturers, distributors and HoReCa suppliers.",
-        "imageAlt": "Frozen chicken breast fillets"
+        "imageAlt": "Frozen chicken breast fillets",
+        "metaTitle": "Wholesale Frozen Chicken Breast Fillet in Tashkent — {brand}",
+        "uses": [
+          "Sausage production: raw material in recipes for cooked sausages and frankfurters.",
+          "Semi-finished foods: nuggets, cutlets and breaded products.",
+          "HoReCa: for suppliers to restaurants, cafés, canteens and catering.",
+          "Distribution: cartons of 10–20 kg are convenient for resale and for picking orders."
+        ]
       },
       "chicken-skin": {
         "name": "Frozen Chicken Skin",
         "short": "Chicken Skin",
         "description": "Frozen chicken skin in carton boxes, a raw material for sausage and meat-processing plants.",
-        "imageAlt": "Frozen chicken skin"
+        "imageAlt": "Frozen chicken skin",
+        "metaTitle": "Wholesale Frozen Chicken Skin in Tashkent — {brand}",
+        "uses": [
+          "Sausage production: raw material in recipes for cooked sausages and frankfurters.",
+          "Semi-finished foods and meat processing: a component of minced blends.",
+          "Distribution: cartons of 10–20 kg are convenient for resale and for picking orders."
+        ]
       },
       "chicken-mince": {
         "name": "Frozen minced chicken",
         "short": "Minced chicken",
         "description": "Frozen Gedik minced chicken in blocks, a raw material for sausage, meat-processing and semi-finished food plants.",
-        "imageAlt": "Frozen block of minced chicken"
+        "imageAlt": "Frozen block of minced chicken",
+        "metaTitle": "Wholesale Frozen Minced Chicken in Tashkent — {brand}",
+        "uses": [
+          "Sausage and meat-processing plants: raw material for further processing.",
+          "Semi-finished foods: raw material for chopped products."
+        ]
       }
     },
     "labels": {
@@ -107,7 +126,11 @@
       "freezingMethod": "Freezing method",
       "pieceWeight": "Piece weight",
       "quantity": "Batch quantity"
-    }
+    },
+    "more": "More about this product",
+    "usesTitle": "Typical uses",
+    "otherTitle": "Other products",
+    "metaDescription": "{description} Origin: {origins}. Wholesale in Tashkent, price on request — {fullName}."
   },
   "about": {
     "title": "Why Work With Us",
@@ -226,7 +249,9 @@
     "telegram": "Message on Telegram",
     "phone": "Phone",
     "email": "Email",
-    "location": "Tashkent, Uzbekistan",
+    "location": "Oybek Street, Oybek mahalla, Eshonguzar, Zangiota District, Tashkent Region, Uzbekistan",
+    "hours": "Daily {opens}–{closes}",
+    "openMap": "Open on the map",
     "form": {
       "name": "Name",
       "company": "Company name",

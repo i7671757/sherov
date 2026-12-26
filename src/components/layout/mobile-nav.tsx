@@ -71,9 +71,13 @@ export function MobileNav({ links, cta, labels, className }: Props) {
   const focusTarget = useRef<string | null>(null);
 
   function goTo(event: React.MouseEvent<HTMLAnchorElement>, href: string) {
+    const url = new URL(href, window.location.href);
+    // A link to another page (a home-page section, seen from a product page)
+    // is followed as a normal link.
+    if (url.pathname !== window.location.pathname || !url.hash) return;
     event.preventDefault();
-    pendingTarget.current = href;
-    focusTarget.current = href;
+    pendingTarget.current = url.hash;
+    focusTarget.current = url.hash;
     setOpen(false);
   }
 

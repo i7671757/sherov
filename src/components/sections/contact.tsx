@@ -1,4 +1,4 @@
-import { MailIcon, MapPinIcon, PhoneIcon, SendIcon } from "lucide-react";
+import { ClockIcon, MailIcon, MapPinIcon, PhoneIcon, SendIcon } from "lucide-react";
 import { cn } from "cn";
 
 import { InquiryForm } from "@/components/forms/inquiry-form";
@@ -7,10 +7,19 @@ import { products, showStock } from "@/config/products";
 import { siteConfig } from "@/config/site";
 import type { Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/get-messages";
+import { fmt } from "@/lib/format";
 import { phoneUrl, telegramUrl, whatsappUrl } from "@/lib/inquiry";
+import { mapUrl } from "@/lib/routes";
 import type { ProductId } from "@/types";
 
-export function Contact({ locale, t }: { locale: Locale; t: Messages }) {
+type Props = {
+  locale: Locale;
+  t: Messages;
+  /** Product the form starts with, on that product's own page. */
+  defaultProduct?: ProductId;
+};
+
+export function Contact({ locale, t, defaultProduct }: Props) {
   const { contact } = siteConfig;
   const quickText = t.inquiryMessage.quick;
   const whatsapp = whatsappUrl(quickText);
@@ -97,10 +106,22 @@ export function Contact({ locale, t }: { locale: Locale; t: Messages }) {
               </li>
             )}
             <li className="flex min-h-11 items-center gap-3 text-muted-foreground">
-              <MapPinIcon aria-hidden="true" className="size-5 text-navy-700" />
-              {siteConfig.location.streetAddress
-                ? `${siteConfig.location.streetAddress}, ${t.contact.location}`
-                : t.contact.location}
+              <ClockIcon aria-hidden="true" className="size-5 shrink-0 text-navy-700" />
+              {fmt(t.contact.hours, siteConfig.hours)}
+            </li>
+            <li className="flex gap-3 py-2.5 text-muted-foreground">
+              <MapPinIcon aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-navy-700" />
+              <address className="not-italic">
+                {t.contact.location}
+                <a
+                  href={mapUrl()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1 block font-medium text-foreground underline underline-offset-4 hover:text-cyan-ink"
+                >
+                  {t.contact.openMap}
+                </a>
+              </address>
             </li>
           </ul>
         </div>
@@ -113,6 +134,7 @@ export function Contact({ locale, t }: { locale: Locale; t: Messages }) {
             productNames={productNames}
             stockKg={stockKg}
             unit={t.units.kg}
+            defaultProduct={defaultProduct}
           />
         </div>
       </div>

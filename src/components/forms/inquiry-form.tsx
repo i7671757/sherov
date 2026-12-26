@@ -38,6 +38,8 @@ type Props = {
   productNames: Record<ProductId, string>;
   stockKg: Record<ProductId, number | null>;
   unit: string;
+  /** Selected from the start, e.g. on that product's own page. */
+  defaultProduct?: ProductId;
 };
 
 type Status =
@@ -63,7 +65,9 @@ export function InquiryForm({
   productNames,
   stockKg,
   unit,
+  defaultProduct,
 }: Props) {
+  const startValues = { ...emptyValues, product: defaultProduct ?? "" };
   const id = useId();
   const [status, setStatus] = useState<Status>({ kind: "idle" });
   const statusRef = useRef<HTMLDivElement>(null);
@@ -80,7 +84,7 @@ export function InquiryForm({
     resolver: zodResolver(inquirySchema),
     // Check a field when the visitor leaves it, then re-check as they fix it.
     mode: "onTouched",
-    defaultValues: emptyValues,
+    defaultValues: startValues,
   });
 
   // "Request price" links elsewhere on the page carry a product id; picking it
@@ -193,7 +197,7 @@ export function InquiryForm({
             type="button"
             variant="outline"
             onClick={() => {
-              reset(emptyValues);
+              reset(startValues);
               setStatus({ kind: "idle" });
             }}
           >

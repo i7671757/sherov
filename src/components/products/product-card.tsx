@@ -7,6 +7,7 @@ import { siteConfig } from "@/config/site";
 import type { Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/get-messages";
 import { fmt, formatNumber, localized } from "@/lib/format";
+import { productPath } from "@/lib/routes";
 import type { Product, ProductSpecs } from "@/types";
 
 type Props = {
@@ -15,6 +16,11 @@ type Props = {
   t: Messages;
   /** Puts the picture on the right on wide screens. */
   reversed?: boolean;
+  /**
+   * "page" is the product's own page: its name is the page heading and there
+   * is no link to itself. "card" (default) is one of several on the home page.
+   */
+  variant?: "card" | "page";
 };
 
 /** Only confirmed (filled-in) specifications make it to the page. */
@@ -27,7 +33,16 @@ function confirmedSpecs(specs: ProductSpecs, locale: Locale, t: Messages) {
   });
 }
 
-export function ProductCard({ product, locale, t, reversed }: Props) {
+export function ProductCard({
+  product,
+  locale,
+  t,
+  reversed,
+  variant = "card",
+}: Props) {
+  const isPage = variant === "page";
+  const Title = isPage ? "h1" : "h3";
+  const Subtitle = isPage ? "h2" : "h4";
   const item = t.products.items[product.id];
   const titleId = `${product.id}-title`;
   const origins = product.batches.map((batch) => t.countries[batch.origin]);
@@ -98,7 +113,10 @@ export function ProductCard({ product, locale, t, reversed }: Props) {
     <article
       id={product.id}
       aria-labelledby={titleId}
-      className="grid gap-x-12 gap-y-8 border-t border-navy-900/15 py-12 lg:grid-cols-12 lg:py-16"
+      className={cn(
+        "grid gap-x-12 gap-y-8 lg:grid-cols-12",
+        isPage ? "pb-12 lg:pb-16" : "border-t border-navy-900/15 py-12 lg:py-16",
+      )}
     >
       <div className={cn("lg:col-span-6", reversed && "lg:order-last")}>
         {product.image ? (
@@ -109,6 +127,7 @@ export function ProductCard({ product, locale, t, reversed }: Props) {
               width={product.image.width}
               height={product.image.height}
               sizes="(min-width: 1024px) 50vw, 100vw"
+              loading={isPage ? "eager" : undefined}
               className="aspect-4/3 w-full object-cover"
             />
             {product.image.detail && (
@@ -149,12 +168,24 @@ export function ProductCard({ product, locale, t, reversed }: Props) {
       </div>
 
       <div className="lg:col-span-6">
-        <h3
+        <Title
           id={titleId}
-          className="text-3xl leading-tight font-bold sm:text-4xl"
+          className={cn(
+            "leading-tight font-bold",
+            isPage ? "text-4xl sm:text-5xl" : "text-3xl sm:text-4xl",
+          )}
         >
-          {item.name}
-        </h3>
+          {isPage ? (
+            item.name
+          ) : (
+            <a
+              href={productPath(locale, product.id)}
+              className="underline-offset-4 hover:text-cyan-ink hover:underline"
+            >
+              {item.name}
+            </a>
+          )}
+        </Title>
         <p className="mt-3 max-w-[60ch] text-muted-foreground">
           {item.description}
         </p>
@@ -180,12 +211,12 @@ export function ProductCard({ product, locale, t, reversed }: Props) {
 
         {hasAnySpec ? (
         <section aria-labelledby={`${product.id}-batches`} className="mt-8">
-          <h4
+          <Subtitle
             id={`${product.id}-batches`}
             className="font-heading text-xl font-bold"
           >
             {t.products.batchesTitle}
-          </h4>
+          </Subtitle>
 
           {sharedSpecs.length > 0 && (
             <SpecList title={t.products.allBatches} rows={sharedSpecs} />
@@ -227,13 +258,24 @@ export function ProductCard({ product, locale, t, reversed }: Props) {
           </p>
         )}
 
-        <a
-          href="#contact"
-          data-inquiry-product={product.id}
-          className={cn(buttonVariants(), "mt-8 w-full sm:w-auto")}
-        >
-          {t.cta.requestDetails}
-        </a>
+        <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+          <a
+            href="#contact"
+            data-inquiry-product={product.id}
+            className={cn(buttonVariants(), "w-full sm:w-auto")}
+          >
+            {t.cta.requestDetails}
+          </a>
+          {!isPage && (
+            <a
+              href={productPath(locale, product.id)}
+              className={cn(buttonVariants({ variant: "outline" }), "w-full sm:w-auto")}
+            >
+              {t.products.more}
+              <span className="sr-only">: {item.short}</span>
+            </a>
+          )}
+        </div>
       </div>
     </article>
   );

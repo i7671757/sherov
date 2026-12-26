@@ -3,29 +3,35 @@ import { cn } from "cn";
 import { buttonVariants } from "@/components/ui/button";
 import type { Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/get-messages";
+import { homeSection } from "@/lib/routes";
 
 import { LanguageSwitcher } from "./language-switcher";
 import { MobileNav } from "./mobile-nav";
 import { Wordmark } from "./wordmark";
 
-export function navLinks(t: Messages) {
+/**
+ * Sections of the home page. The links carry the page path, so they also work
+ * from a product page; on the home page itself they just scroll. The inquiry
+ * form is on every page, so "contact" stays a jump within the current one.
+ */
+export function navLinks(locale: Locale, t: Messages) {
   return [
-    { href: "#top", label: t.nav.home },
-    { href: "#products", label: t.nav.products },
-    { href: "#about", label: t.nav.about },
-    { href: "#documents", label: t.nav.documents },
+    { href: homeSection(locale, "top"), label: t.nav.home },
+    { href: homeSection(locale, "products"), label: t.nav.products },
+    { href: homeSection(locale, "about"), label: t.nav.about },
+    { href: homeSection(locale, "documents"), label: t.nav.documents },
     { href: "#contact", label: t.nav.contact },
   ];
 }
 
 export function SiteHeader({ locale, t }: { locale: Locale; t: Messages }) {
-  const links = navLinks(t);
+  const links = navLinks(locale, t);
   const cta = { href: "#contact", label: t.cta.requestPrice };
 
   return (
     <header className="on-navy sticky top-0 z-40 border-b border-line-navy bg-navy-950 text-on-navy">
       <div className="container-page flex h-16 items-center gap-2 sm:gap-4 lg:h-20">
-        <Wordmark href="#top" label={t.a11y.homeLink} />
+        <Wordmark href={homeSection(locale, "top")} label={t.a11y.homeLink} />
 
         <nav aria-label={t.a11y.mainNav} className="ml-auto hidden xl:block">
           <ul className="flex items-center">

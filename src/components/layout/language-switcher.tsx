@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { cn } from "cn";
 
 import {
@@ -17,10 +18,14 @@ type Props = {
 };
 
 /**
- * RU / UZ / EN links. Each one is a real link to that language's page; the
- * click also remembers the choice and keeps the visitor on the same section.
+ * RU / UZ / EN links. Each one is a real link to the same page in that
+ * language; the click also remembers the choice and keeps the visitor on the
+ * same section.
  */
 export function LanguageSwitcher({ current, label, names, className }: Props) {
+  // "/ru/products/chicken-skin" -> "/products/chicken-skin"; "" on the home page.
+  const rest = usePathname().replace(/^\/[^/]+/, "");
+
   return (
     <nav aria-label={label} className={className}>
       <ul className="flex items-center">
@@ -29,7 +34,7 @@ export function LanguageSwitcher({ current, label, names, className }: Props) {
           return (
             <li key={locale}>
               <a
-                href={`/${locale}`}
+                href={`/${locale}${rest}`}
                 hrefLang={localeTags[locale]}
                 lang={localeTags[locale]}
                 aria-current={active ? "page" : undefined}
@@ -37,7 +42,7 @@ export function LanguageSwitcher({ current, label, names, className }: Props) {
                   document.cookie = `${localeCookie}=${locale}; path=/; max-age=31536000; samesite=lax`;
                   if (window.location.hash) {
                     event.preventDefault();
-                    window.location.assign(`/${locale}${window.location.hash}`);
+                    window.location.assign(`/${locale}${rest}${window.location.hash}`);
                   }
                 }}
                 className={cn(
